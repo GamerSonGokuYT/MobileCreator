@@ -368,7 +368,7 @@ private fun BugReportDialog(onClose: () -> Unit) {
     )
 }
 
-/** The licenses of the parts of the project and where the official AFL-3.0 text can be read. The texts here are short summaries. */
+/** The licenses of the parts of the project and where the official GPL-3.0 text can be read. The texts here are short summaries. */
 @Composable
 private fun LicensesDialog(onClose: () -> Unit) {
     val ctx = LocalContext.current
@@ -381,7 +381,7 @@ private fun LicensesDialog(onClose: () -> Unit) {
         } },
         confirmButton = { TextButton(onClick = onClose) { Text(stringResource(R.string.action_close)) } },
         dismissButton = { TextButton(onClick = {
-            try { ctx.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse("https://opensource.org/license/afl-3-0"))) } catch (e: Exception) { }
+            try { ctx.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse("https://www.gnu.org/licenses/gpl-3.0.html"))) } catch (e: Exception) { }
         }) { Text(stringResource(R.string.licenses_open_afl)) } },
     )
 }

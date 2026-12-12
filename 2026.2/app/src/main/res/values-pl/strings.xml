@@ -1030,7 +1030,7 @@
     <string name="legal_notice">Mobile Creator to niezależnie rozwijany projekt open source. Nie jest powiązany z Pylo ani oficjalnym projektem MCreator, ani przez nich wspierany lub z nimi związany. Minecraft jest znakiem towarowym Mojang Studios.</string>
     <string name="about_title">INFORMACJE</string>
     <string name="about_subtitle">Mobile Creator, licencja i notices</string>
-    <string name="about_license">Licencje: kod i logo AFL-3.0 · tekstury MIT · dołączone wtyczki generatorów GPL-3.0 (z MCreator). Zobacz LICENSE, ASSETS_LICENSE.md i THIRD_PARTY_NOTICES.md w źródłach.</string>
+    <string name="about_license">Licencje: kod i logo GPL-3.0-or-later · tekstury MIT · dołączone wtyczki generatorów GPL-3.0 (z MCreator). Zobacz LICENSE, ASSETS_LICENSE.md i THIRD_PARTY_NOTICES.md w źródłach.</string>
     <string name="runtime_dl_title">Downloads during konfiguracja</string>
     <string name="runtime_dl_notice">Mobile Creator może pobrać środowisko uruchomieniowe Javy i dystrybucję Gradle podczas konfiguracji, aby mody do Minecrafta można było budować bezpośrednio na urządzeniu z Androidem. Środowisko Javy pochodzi z repozytorium pakietów Termux (packages.termux.dev, z lustrem cdimage.debian.org jako zapasowym), a Gradle z services.gradle.org.\\n\\nTe pliki są przechowywane w prywatnym katalogu środowiska aplikacji i służą wyłącznie do zapewnienia środowiska budowania. Pakiety Javy są sprawdzane względem wartości SHA-256 z indeksu pakietów repozytorium, a Gradle względem pliku SHA-256 opublikowanego razem z nim; środowisko jest oznaczane jako gotowe dopiero po faktycznym uruchomieniu. Pliki już obecne i zweryfikowane nie są pobierane ponownie. Postęp i weryfikacja są pokazywane podczas konfiguracji.</string>
     <string name="bug_title">Raport Problem</string>
@@ -1091,8 +1091,8 @@
     <string name="license_pick_title">Wybierz licencję</string>
     <string name="about_licenses_btn">Licencje</string>
     <string name="licenses_title">Licencje</string>
-    <string name="licenses_afl_hint">Oficjalny tekst AFL-3.0 jest opublikowany w internecie; przycisk go otwiera.</string>
-    <string name="licenses_open_afl">Przeczytaj AFL-3.0 online</string>
+    <string name="licenses_afl_hint">Oficjalny tekst GPL-3.0 jest opublikowany w internecie; przycisk go otwiera.</string>
+    <string name="licenses_open_afl">Przeczytaj GPL-3.0 online</string>
     <string name="guide_open">Przewodnik</string>
     <string name="guide_title">Przewodnik</string>
     <string name="guide_t1">Obszary robocze</string>
@@ -1107,7 +1107,7 @@
     <string name="guide_b2">Dodawaj bloki, przedmioty, zbroje, moby, przepisy i więcej na karcie Elementy.</string>
     <string name="guide_b3">Narysuj teksturę, wybierz ją z biblioteki lub zaimportuj plik PNG. Warstwy zbroi muszą mieć rozmiar 64×32.</string>
     <string name="guide_b6">Kopie zapasowe są tworzone automatycznie raz dziennie i można je przywrócić na karcie Kopie zapasowe. Wtyczki dodają generatory; wtyczka, która nie podaje obsługiwanej wersji MCreator, jest wyświetlana jako nieznana.</string>
-    <string name="licenses_body">Kod źródłowy i logo Mobile Creator: Academic Free License 3.0 (AFL-3.0).\n\nPaczka tekstur: licencja MIT.\n\nDołączone wtyczki generatorów (NeoForge 1.21.1 i 26.1.2): GPL-3.0, z projektu MCreator.\n\nBiblioteki firm trzecich zachowują własne licencje (zobacz THIRD_PARTY_NOTICES.md w kodzie źródłowym).</string>
+    <string name="licenses_body">Kod źródłowy i logo Mobile Creator: GNU General Public License 3.0 lub nowsza (GPL-3.0-or-later).\n\nPaczka tekstur: licencja MIT.\n\nDołączone wtyczki generatorów (NeoForge 1.21.1 i 26.1.2): GPL-3.0, z projektu MCreator.\n\nBiblioteki firm trzecich zachowują własne licencje (zobacz THIRD_PARTY_NOTICES.md w kodzie źródłowym).</string>
     <string name="bug_include_log">Dołącz koniec ostatniego dziennika budowania (tekst techniczny)</string>
     <string name="st_import">Importuj plik .nbt struktury (z bloku struktury)</string>
     <string name="st_import_ok">Zaimportowano %1$d bloków (%2$d × %3$d × %4$d).</string>

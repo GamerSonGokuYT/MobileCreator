@@ -9,8 +9,8 @@ Mobile Creator source code (see `LICENSE`) does **not** automatically apply to t
 | `app/src/main/assets/texture_pack.zip` (5,358 pictures, ~13 MB) | Statement by the project owner: made by the owner and friends for this project. Not independently verified by the code authors. | **MIT** (`LICENSES/MIT.txt`) | Distributable under MIT **if** every picture really is the owner's work. Any picture that copies or recolors a Mojang/Minecraft texture is not covered and must be removed. |
 | `app/src/main/assets/bundled_plugins/generator-1.21.1.zip` | MCreator generator plugin (`plugin.json` id `generator-1.21.1`), as stated by the owner. | **GPL-3.0** (`LICENSES/GPL-3.0.txt`) | Redistributable under GPL-3.0 with upstream notices kept and changes marked. See `THIRD_PARTY_NOTICES.md`. Some generators use official Minecraft mappings under a Microsoft license. |
 | `app/src/main/assets/bundled_plugins/generator-26.1.x.zip` | Same (`plugin.json` id `generator-26.1.x`). | **GPL-3.0** | Same. |
-| `app/src/main/res/drawable-nodpi/logo*.png` and launcher icons | Owner's own work. | **AFL-3.0** | Distributable. |
-| Source code | Mobile Creator authors | **AFL-3.0** (see `LICENSE`) | Distributable; `LICENSE` holds the official AFL-3.0 text. |
+| `app/src/main/res/drawable-nodpi/logo*.png` and launcher icons | Owner's own work. | **GPL-3.0-or-later** | Distributable. |
+| Source code | Mobile Creator authors | **GPL-3.0-or-later** (see `LICENSE`) | Distributable; `LICENSE` holds the GPL-3.0 text. |
 
 ## What a release needs
 

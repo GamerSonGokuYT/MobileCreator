@@ -1030,7 +1030,7 @@
     <string name="legal_notice">Mobile Creator est un projet open source développé de manière indépendante. Il n\'est pas affilié à Pylo ni au projet officiel MCreator, ni approuvé ou associé par eux. Minecraft est une marque de Mojang Studios.</string>
     <string name="about_title">À PROPOS</string>
     <string name="about_subtitle">Mobile Creator, licence et notices</string>
-    <string name="about_license">Licences : code et logo AFL-3.0 · textures MIT · plugins de générateur inclus GPL-3.0 (de MCreator). Voir LICENSE, ASSETS_LICENSE.md et THIRD_PARTY_NOTICES.md dans les sources.</string>
+    <string name="about_license">Licences : code et logo GPL-3.0-or-later · textures MIT · plugins de générateur inclus GPL-3.0 (de MCreator). Voir LICENSE, ASSETS_LICENSE.md et THIRD_PARTY_NOTICES.md dans les sources.</string>
     <string name="runtime_dl_title">Téléchargements during configuration</string>
     <string name="runtime_dl_notice">Mobile Creator peut télécharger l\'environnement d\'exécution Java et la distribution Gradle pendant la configuration afin de compiler des mods Minecraft directement sur votre appareil Android. L\'environnement Java provient du dépôt de paquets Termux (packages.termux.dev, avec le miroir cdimage.debian.org en secours) et Gradle provient de services.gradle.org.\\n\\nCes fichiers sont stockés dans le répertoire d\'exécution privé de l\'application et servent uniquement à fournir l\'environnement de compilation. Les paquets Java sont vérifiés par rapport aux valeurs SHA-256 de l\'index de paquets du dépôt et Gradle par rapport au fichier SHA-256 publié avec lui ; un environnement n\'est marqué prêt qu\'après avoir réellement démarré. Les fichiers déjà présents et vérifiés ne sont pas téléchargés de nouveau. La progression et la vérification s\'affichent pendant la configuration.</string>
     <string name="bug_title">Rapport Un Problème</string>
@@ -1091,8 +1091,8 @@
     <string name="license_pick_title">Choisir une licence</string>
     <string name="about_licenses_btn">Licences</string>
     <string name="licenses_title">Licences</string>
-    <string name="licenses_afl_hint">Le texte officiel de l\'AFL-3.0 est publié en ligne ; le bouton l\'ouvre.</string>
-    <string name="licenses_open_afl">Lire l\'AFL-3.0 en ligne</string>
+    <string name="licenses_afl_hint">Le texte officiel de l\'GPL-3.0 est publié en ligne ; le bouton l\'ouvre.</string>
+    <string name="licenses_open_afl">Lire l\'GPL-3.0 en ligne</string>
     <string name="guide_open">Guide</string>
     <string name="guide_title">Guide</string>
     <string name="guide_t1">Espaces de travail</string>
@@ -1107,7 +1107,7 @@
     <string name="guide_b2">Ajoutez des blocs, objets, armures, mobs, recettes et plus encore dans l’onglet Éléments.</string>
     <string name="guide_b3">Dessinez une texture, choisissez-en une dans la bibliothèque ou importez un fichier PNG. Les couches d’armure doivent faire 64×32.</string>
     <string name="guide_b6">Les sauvegardes sont effectuées automatiquement une fois par jour et peuvent être restaurées dans l’onglet Sauvegardes. Les plugins ajoutent des générateurs ; un plugin qui n’indique pas quelle version de MCreator il prend en charge est affiché comme inconnu.</string>
-    <string name="licenses_body">Code source et logo de Mobile Creator : Academic Free License 3.0 (AFL-3.0).\n\nPack de textures : licence MIT.\n\nPlugins de générateur inclus (NeoForge 1.21.1 et 26.1.2) : GPL-3.0, issus du projet MCreator.\n\nLes bibliothèques tierces conservent leurs propres licences (voir THIRD_PARTY_NOTICES.md dans le code source).</string>
+    <string name="licenses_body">Code source et logo de Mobile Creator : licence publique générale GNU 3.0 ou ultérieure (GPL-3.0-or-later).\n\nPack de textures : licence MIT.\n\nPlugins de générateur inclus (NeoForge 1.21.1 et 26.1.2) : GPL-3.0, issus du projet MCreator.\n\nLes bibliothèques tierces conservent leurs propres licences (voir THIRD_PARTY_NOTICES.md dans le code source).</string>
     <string name="bug_include_log">Inclure la fin du dernier journal de compilation (texte technique)</string>
     <string name="st_import">Importer un fichier .nbt de structure (d\'un bloc de structure)</string>
     <string name="st_import_ok">%1$d blocs importés (%2$d × %3$d × %4$d).</string>

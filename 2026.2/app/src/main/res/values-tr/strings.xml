@@ -1029,7 +1029,7 @@
     <string name="legal_notice">Mobile Creator bağımsız olarak geliştirilmiş açık kaynaklı bir projedir. Pylo veya resmi MCreator projesi ile hiçbir bağlantısı yoktur. Minecraft, Mojang Studios\'un ticari markasıdır.</string>
     <string name="about_title">HAKKINDA</string>
     <string name="about_subtitle">Mobile Creator, lisans ve bildirimler</string>
-    <string name="about_license">Lisanslar: kod ve logo AFL-3.0 · texture\'lar MIT · uygulamayla gelen generator eklentileri GPL-3.0 (MCreator\'dan). Kaynaktaki LICENSE, ASSETS_LICENSE.md ve THIRD_PARTY_NOTICES.md dosyalarına bakın.</string>
+    <string name="about_license">Lisanslar: kod ve logo GPL-3.0-or-later · texture\'lar MIT · uygulamayla gelen generator eklentileri GPL-3.0 (MCreator\'dan). Kaynaktaki LICENSE, ASSETS_LICENSE.md ve THIRD_PARTY_NOTICES.md dosyalarına bakın.</string>
     <string name="runtime_dl_title">Kurulum sırasında indirmeler</string>
     <string name="runtime_dl_notice">Mobile Creator, Minecraft modlarını doğrudan Android cihazınızda derleyebilmek için kurulum sırasında Java çalışma zamanını ve Gradle dağıtımını indirebilir. Java çalışma zamanı Termux paket deposundan (packages.termux.dev; yedek olarak cdimage.debian.org yansısı), Gradle ise services.gradle.org adresinden gelir.\\n\\nBu dosyalar uygulamanın kendi özel çalışma alanına kaydedilir ve yalnızca derleme altyapısını çalıştırmak için kullanılır. Java paketleri deponun paket dizinindeki SHA-256 değerleriyle, Gradle ise yanında yayımlanan SHA-256 dosyasıyla doğrulanır; bir çalışma zamanı ancak gerçekten çalıştırıldıktan sonra hazır sayılır. Mevcut ve doğrulanmış dosyalar tekrar indirilmez. İndirme ve doğrulama ilerlemesi kurulum sırasında gösterilir.</string>
     <string name="bug_title">SORUN BİLDİR</string>
@@ -1091,8 +1091,8 @@
     <string name="license_pick_title">Lisans seç</string>
     <string name="about_licenses_btn">Lisanslar</string>
     <string name="licenses_title">Lisanslar</string>
-    <string name="licenses_afl_hint">Resmi AFL-3.0 metni internette yayımlanır; düğme onu açar.</string>
-    <string name="licenses_open_afl">AFL-3.0 metnini çevrimiçi oku</string>
+    <string name="licenses_afl_hint">Resmi GPL-3.0 metni internette yayımlanır; düğme onu açar.</string>
+    <string name="licenses_open_afl">GPL-3.0 metnini çevrimiçi oku</string>
     <string name="guide_open">Rehber</string>
     <string name="guide_title">Rehber</string>
     <string name="guide_t1">Çalışma alanları</string>
@@ -1107,7 +1107,7 @@
     <string name="guide_b2">Elements sekmesinden blok, eşya, zırh, yaratık, tarif ve daha fazlasını ekleyin.</string>
     <string name="guide_b3">Bir doku çizin, kütüphaneden seçin veya bir PNG dosyası içe aktarın. Zırh katmanları 64×32 olmalıdır.</string>
     <string name="guide_b6">Yedekler günde bir kez otomatik olarak alınır ve Backups sekmesinden geri yüklenebilir. Eklentiler oluşturucu ekler; hangi MCreator sürümünü desteklediğini belirtmeyen bir eklenti bilinmiyor olarak gösterilir.</string>
-    <string name="licenses_body">Mobile Creator kaynak kodu ve logosu: Academic Free License 3.0 (AFL-3.0).\n\nDoku paketi: MIT Lisansı.\n\nDahili oluşturucu eklentileri (NeoForge 1.21.1 ve 26.1.2): GPL-3.0, MCreator projesinden.\n\nÜçüncü taraf kütüphaneler kendi lisanslarını korur (kaynaktaki THIRD_PARTY_NOTICES.md dosyasına bakın).</string>
+    <string name="licenses_body">Mobile Creator kaynak kodu ve logosu: GNU Genel Kamu Lisansı 3.0 veya sonrası (GPL-3.0-or-later).\n\nDoku paketi: MIT Lisansı.\n\nDahili oluşturucu eklentileri (NeoForge 1.21.1 ve 26.1.2): GPL-3.0, MCreator projesinden.\n\nÜçüncü taraf kütüphaneler kendi lisanslarını korur (kaynaktaki THIRD_PARTY_NOTICES.md dosyasına bakın).</string>
     <string name="bug_include_log">Son derleme günlüğünün sonunu ekle (teknik metin)</string>
     <string name="st_import">Bir yapı .nbt dosyası içe aktar (yapı bloğundan)</string>
     <string name="st_import_ok">%1$d blok içe aktarıldı (%2$d × %3$d × %4$d).</string>

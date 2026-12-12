@@ -1030,7 +1030,7 @@
     <string name="legal_notice">Mobile Creator — независимо разрабатываемый проект с открытым исходным кодом. Он не связан с Pylo или официальным проектом MCreator и не одобрен ими. Minecraft — товарный знак Mojang Studios.</string>
     <string name="about_title">О ПРИЛОЖЕНИИ</string>
     <string name="about_subtitle">Mobile Creator, лицензия и notices</string>
-    <string name="about_license">Лицензии: код и логотип AFL-3.0 · текстуры MIT · встроенные плагины генераторов GPL-3.0 (из MCreator). См. LICENSE, ASSETS_LICENSE.md и THIRD_PARTY_NOTICES.md в исходниках.</string>
+    <string name="about_license">Лицензии: код и логотип GPL-3.0-or-later · текстуры MIT · встроенные плагины генераторов GPL-3.0 (из MCreator). См. LICENSE, ASSETS_LICENSE.md и THIRD_PARTY_NOTICES.md в исходниках.</string>
     <string name="runtime_dl_title">Downloads during настройка</string>
     <string name="runtime_dl_notice">Mobile Creator может загрузить среду Java и дистрибутив Gradle во время настройки, чтобы моды Minecraft собирались прямо на вашем Android-устройстве. Среда Java загружается из репозитория пакетов Termux (packages.termux.dev, запасное зеркало cdimage.debian.org), а Gradle — с services.gradle.org.\\n\\nЭти файлы хранятся в закрытом каталоге среды выполнения приложения и используются только для среды сборки. Пакеты Java проверяются по SHA-256 из индекса пакетов репозитория, а Gradle — по опубликованному вместе с ним файлу SHA-256; среда помечается готовой, только если она действительно запущена. Уже имеющиеся проверенные файлы повторно не загружаются. Ход загрузки и проверки показывается во время настройки.</string>
     <string name="bug_title">отчёт проблема</string>
@@ -1091,8 +1091,8 @@
     <string name="license_pick_title">Выберите лицензию</string>
     <string name="about_licenses_btn">Лицензии</string>
     <string name="licenses_title">Лицензии</string>
-    <string name="licenses_afl_hint">Официальный текст AFL-3.0 опубликован в интернете; кнопка открывает его.</string>
-    <string name="licenses_open_afl">Читать AFL-3.0 онлайн</string>
+    <string name="licenses_afl_hint">Официальный текст GPL-3.0 опубликован в интернете; кнопка открывает его.</string>
+    <string name="licenses_open_afl">Читать GPL-3.0 онлайн</string>
     <string name="guide_open">Руководство</string>
     <string name="guide_title">Руководство</string>
     <string name="guide_t1">Рабочие области</string>
@@ -1107,7 +1107,7 @@
     <string name="guide_b2">Добавляйте блоки, предметы, броню, мобов, рецепты и многое другое на вкладке Элементы.</string>
     <string name="guide_b3">Нарисуйте текстуру, выберите её из библиотеки или импортируйте файл PNG. Слои брони должны быть размером 64×32.</string>
     <string name="guide_b6">Резервные копии создаются автоматически раз в день и могут быть восстановлены на вкладке Резервные копии. Плагины добавляют генераторы; плагин, который не указывает, какую версию MCreator он поддерживает, отображается как неизвестный.</string>
-    <string name="licenses_body">Исходный код и логотип Mobile Creator: Academic Free License 3.0 (AFL-3.0).\n\nПакет текстур: лицензия MIT.\n\nВстроенные плагины генераторов (NeoForge 1.21.1 и 26.1.2): GPL-3.0, из проекта MCreator.\n\nСторонние библиотеки сохраняют собственные лицензии (см. THIRD_PARTY_NOTICES.md в исходном коде).</string>
+    <string name="licenses_body">Исходный код и логотип Mobile Creator: GNU General Public License 3.0 или новее (GPL-3.0-or-later).\n\nПакет текстур: лицензия MIT.\n\nВстроенные плагины генераторов (NeoForge 1.21.1 и 26.1.2): GPL-3.0, из проекта MCreator.\n\nСторонние библиотеки сохраняют собственные лицензии (см. THIRD_PARTY_NOTICES.md в исходном коде).</string>
     <string name="bug_include_log">Добавить конец последнего журнала сборки (технический текст)</string>
     <string name="st_import">Импортировать файл структуры .nbt (из блока структуры)</string>
     <string name="st_import_ok">Импортировано блоков: %1$d (%2$d × %3$d × %4$d).</string>

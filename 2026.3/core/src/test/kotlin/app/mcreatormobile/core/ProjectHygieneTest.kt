@@ -24,11 +24,11 @@ class ProjectHygieneTest {
     }
 
     @Test fun licensesAreDeclaredAndAssetsDocumented() {
-        assertTrue(text("LICENSE").contains("AFL-3.0") && text("LICENSE").contains("External Deployment") && text("LICENSE").contains("Lawrence Rosen"))
+        assertTrue(text("LICENSE").contains("SPDX-License-Identifier: GPL-3.0-or-later") && text("LICENSE").contains("Version 3, 29 June 2007"))
         assertTrue(text("LICENSES/GPL-3.0.txt").contains("Version 3, 29 June 2007"))
         assertTrue(text("LICENSES/MIT.txt").startsWith("MIT License"))
         val a = text("ASSETS_LICENSE.md")
-        listOf("texture_pack.zip", "generator-1.21.1.zip", "generator-26.3.x.zip", "MIT", "GPL-3.0", "AFL-3.0").forEach { assertTrue(a.contains(it), it) }
+        listOf("texture_pack.zip", "generator-1.21.1.zip", "generator-26.3.x.zip", "MIT", "GPL-3.0").forEach { assertTrue(a.contains(it), it) }
         assertTrue(File(root, "THIRD_PARTY_NOTICES.md").isFile)
     }
 

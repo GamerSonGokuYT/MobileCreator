@@ -350,3 +350,4 @@ Not done / limits: MCreator's Java plugin API (plugin classes, Blockly editor, d
 - Mob AI editor (auto or custom: swim, melee, panic, wander, watch player, look around, leap, avoid players, eat grass), 4 more immunities, animated portal texture (frame strip + speed), compiler-error card in the build tab (by element), all with 20-language strings. NOT compiled or tested: written after the test environment was lost.
 - Blocks: optional separate texture on each face (top, left, front, right, back; main = bottom), with import by file name and 20-language strings. Not compiled or tested.
 - The block texture section shows the unfolded cube (top, four sides, bottom) when each face has its own texture. Not compiled.
+- License is now GPL-3.0-or-later for code and logo (LICENSE, README, notices, in-app text in 20 languages, hygiene test). F-Droid draft recipe in fdroid/. scripts/mc-update.sh puts new ZIPs into the project folders and the GitHub repository.

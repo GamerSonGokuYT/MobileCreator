@@ -1,0 +1,26 @@
+# Draft recipe for the F-Droid data repository (fdroiddata/metadata/app.mobilecreator.v2026_3.yml).
+# Review before submitting: see fdroid/README.md for the open points.
+Categories:
+  - Development
+License: GPL-3.0-or-later
+AuthorName: GamerSonGokuYT
+SourceCode: https://github.com/GamerSonGokuYT/MobileCreator
+IssueTracker: https://github.com/GamerSonGokuYT/MobileCreator/issues
+
+AutoName: Mobile Creator
+
+RepoType: git
+Repo: https://github.com/GamerSonGokuYT/MobileCreator.git
+
+Builds:
+  - versionName: '2026.3'
+    versionCode: 3
+    commit: v2026.3
+    subdir: 2026.3/app
+    gradle:
+      - yes
+
+AutoUpdateMode: Version
+UpdateCheckMode: Tags
+CurrentVersion: '2026.3'
+CurrentVersionCode: 3

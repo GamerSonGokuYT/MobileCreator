@@ -1030,7 +1030,7 @@
     <string name="legal_notice">Mobile Creator एक स्वतंत्र रूप से विकसित ओपन-सोर्स प्रोजेक्ट है। इसका Pylo या आधिकारिक MCreator प्रोजेक्ट से कोई संबंध, समर्थन या जुड़ाव नहीं है। Minecraft, Mojang Studios का ट्रेडमार्क है।</string>
     <string name="about_title">परिचय</string>
     <string name="about_subtitle">Mobile Creator, लाइसेंस और notices</string>
-    <string name="about_license">लाइसेंस: कोड और लोगो AFL-3.0 · टेक्सचर MIT · शामिल जनरेटर प्लगइन GPL-3.0 (MCreator से)। सोर्स में LICENSE, ASSETS_LICENSE.md और THIRD_PARTY_NOTICES.md देखें।</string>
+    <string name="about_license">लाइसेंस: कोड और लोगो GPL-3.0-or-later · टेक्सचर MIT · शामिल जनरेटर प्लगइन GPL-3.0 (MCreator से)। सोर्स में LICENSE, ASSETS_LICENSE.md और THIRD_PARTY_NOTICES.md देखें।</string>
     <string name="runtime_dl_title">Downloads during सेटअप</string>
     <string name="runtime_dl_notice">Mobile Creator सेटअप के दौरान Java रनटाइम और Gradle वितरण डाउनलोड कर सकता है ताकि Minecraft मॉड सीधे आपके Android डिवाइस पर बनाए जा सकें। Java रनटाइम Termux पैकेज रिपॉजिटरी (packages.termux.dev, विकल्प के तौर पर cdimage.debian.org मिरर) से और Gradle services.gradle.org से आता है।\\n\\nये फ़ाइलें ऐप की निजी रनटाइम डायरेक्टरी में सेव होती हैं और केवल बिल्ड एनवायरनमेंट देने के लिए इस्तेमाल होती हैं। Java पैकेज रिपॉजिटरी के पैकेज इंडेक्स के SHA-256 मानों से और Gradle उसके साथ प्रकाशित SHA-256 फ़ाइल से जाँचे जाते हैं; रनटाइम को तभी तैयार माना जाता है जब वह वास्तव में चालू हो चुका हो। जो फ़ाइलें पहले से मौजूद और सत्यापित हैं, वे दोबारा डाउनलोड नहीं होतीं। सेटअप के दौरान प्रगति और सत्यापन दिखाया जाता है।</string>
     <string name="bug_title">रिपोर्ट A समस्या</string>
@@ -1098,9 +1098,9 @@
     <string name="el_egg_dot_color">स्पॉन अंडे के धब्बों का रंग (#RRGGBB)</string>
     <string name="about_licenses_btn">लाइसेंस</string>
     <string name="licenses_title">लाइसेंस</string>
-    <string name="licenses_body">Mobile Creator का सोर्स कोड और लोगो: Academic Free License 3.0 (AFL-3.0)।\n\nटेक्सचर पैक: MIT लाइसेंस।\n\nसाथ आने वाले जनरेटर प्लगइन (NeoForge 1.21.1, 26.1.2 और 26.3): GPL-3.0, MCreator प्रोजेक्ट से।\n\nतृतीय-पक्ष लाइब्रेरी अपने-अपने लाइसेंस बनाए रखती हैं (सोर्स में THIRD_PARTY_NOTICES.md देखें)।</string>
-    <string name="licenses_afl_hint">AFL-3.0 का आधिकारिक पाठ ऑनलाइन प्रकाशित है; बटन उसे खोलता है।</string>
-    <string name="licenses_open_afl">AFL-3.0 ऑनलाइन पढ़ें</string>
+    <string name="licenses_body">Mobile Creator का सोर्स कोड और लोगो: GNU जनरल पब्लिक लाइसेंस 3.0 या बाद का (GPL-3.0-or-later)।\n\nटेक्सचर पैक: MIT लाइसेंस।\n\nसाथ आने वाले जनरेटर प्लगइन (NeoForge 1.21.1, 26.1.2 और 26.3): GPL-3.0, MCreator प्रोजेक्ट से।\n\nतृतीय-पक्ष लाइब्रेरी अपने-अपने लाइसेंस बनाए रखती हैं (सोर्स में THIRD_PARTY_NOTICES.md देखें)।</string>
+    <string name="licenses_afl_hint">GPL-3.0 का आधिकारिक पाठ ऑनलाइन प्रकाशित है; बटन उसे खोलता है।</string>
+    <string name="licenses_open_afl">GPL-3.0 ऑनलाइन पढ़ें</string>
     <string name="guide_open">गाइड</string>
     <string name="guide_title">गाइड</string>
     <string name="guide_t1">वर्कस्पेस</string>

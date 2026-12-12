@@ -1030,7 +1030,7 @@
     <string name="legal_notice">Mobile Creator là dự án mã nguồn mở được phát triển độc lập. Dự án không liên kết, không được bảo trợ và không có quan hệ với Pylo hay dự án MCreator chính thức. Minecraft là nhãn hiệu của Mojang Studios.</string>
     <string name="about_title">GIỚI THIỆU</string>
     <string name="about_subtitle">Mobile Creator, giấy phép và notices</string>
-    <string name="about_license">Giấy phép: mã và logo AFL-3.0 · kết cấu MIT · plugin trình tạo đi kèm GPL-3.0 (từ MCreator). Xem LICENSE, ASSETS_LICENSE.md và THIRD_PARTY_NOTICES.md trong mã nguồn.</string>
+    <string name="about_license">Giấy phép: mã và logo GPL-3.0-or-later · kết cấu MIT · plugin trình tạo đi kèm GPL-3.0 (từ MCreator). Xem LICENSE, ASSETS_LICENSE.md và THIRD_PARTY_NOTICES.md trong mã nguồn.</string>
     <string name="runtime_dl_title">Downloads during thiết lập</string>
     <string name="runtime_dl_notice">Mobile Creator có thể tải xuống Java runtime và bản phân phối Gradle trong lúc thiết lập để có thể build mod Minecraft trực tiếp trên thiết bị Android của bạn. Java runtime lấy từ kho gói Termux (packages.termux.dev, với bản mirror cdimage.debian.org làm dự phòng) và Gradle lấy từ services.gradle.org.\\n\\nCác tệp này được lưu trong thư mục runtime riêng của ứng dụng và chỉ dùng để cung cấp môi trường build. Gói Java được kiểm tra theo giá trị SHA-256 trong chỉ mục gói của kho, Gradle theo tệp SHA-256 được công bố kèm theo; runtime chỉ được đánh dấu sẵn sàng sau khi đã thực sự khởi chạy. Các tệp đã có và đã xác minh sẽ không tải lại. Tiến trình và kết quả xác minh được hiển thị trong lúc thiết lập.</string>
     <string name="bug_title">Báo cáo Sự cố</string>
@@ -1091,8 +1091,8 @@
     <string name="license_pick_title">Chọn giấy phép</string>
     <string name="about_licenses_btn">Giấy phép</string>
     <string name="licenses_title">Giấy phép</string>
-    <string name="licenses_afl_hint">Văn bản chính thức của AFL-3.0 được đăng trực tuyến; nút này sẽ mở nó.</string>
-    <string name="licenses_open_afl">Đọc AFL-3.0 trực tuyến</string>
+    <string name="licenses_afl_hint">Văn bản chính thức của GPL-3.0 được đăng trực tuyến; nút này sẽ mở nó.</string>
+    <string name="licenses_open_afl">Đọc GPL-3.0 trực tuyến</string>
     <string name="guide_open">Hướng dẫn</string>
     <string name="guide_title">Hướng dẫn</string>
     <string name="guide_t1">Không gian làm việc</string>
@@ -1107,7 +1107,7 @@
     <string name="guide_b2">Thêm khối, vật phẩm, giáp, sinh vật, công thức và nhiều thứ khác trong tab Phần tử.</string>
     <string name="guide_b3">Vẽ một texture, chọn từ thư viện hoặc nhập tệp PNG. Các lớp giáp phải có kích thước 64×32.</string>
     <string name="guide_b6">Bản sao lưu được tạo tự động mỗi ngày một lần và có thể khôi phục trong tab Sao lưu. Plugin thêm các bộ tạo; plugin không nêu rõ hỗ trợ phiên bản MCreator nào sẽ được hiển thị là không xác định.</string>
-    <string name="licenses_body">Mã nguồn và logo của Mobile Creator: Academic Free License 3.0 (AFL-3.0).\n\nGói texture: Giấy phép MIT.\n\nCác plugin bộ tạo đi kèm (NeoForge 1.21.1 và 26.1.2): GPL-3.0, từ dự án MCreator.\n\nCác thư viện bên thứ ba giữ giấy phép riêng của chúng (xem THIRD_PARTY_NOTICES.md trong mã nguồn).</string>
+    <string name="licenses_body">Mã nguồn và logo của Mobile Creator: Giấy phép Công cộng GNU 3.0 trở lên (GPL-3.0-or-later).\n\nGói texture: Giấy phép MIT.\n\nCác plugin bộ tạo đi kèm (NeoForge 1.21.1 và 26.1.2): GPL-3.0, từ dự án MCreator.\n\nCác thư viện bên thứ ba giữ giấy phép riêng của chúng (xem THIRD_PARTY_NOTICES.md trong mã nguồn).</string>
     <string name="bug_include_log">Đính kèm phần cuối của nhật ký biên dịch gần nhất (văn bản kỹ thuật)</string>
     <string name="st_import">Nhập tệp cấu trúc .nbt (từ khối cấu trúc)</string>
     <string name="st_import_ok">Đã nhập %1$d khối (%2$d × %3$d × %4$d).</string>

@@ -7,6 +7,4 @@
 | Android Jetpack / Compose, Kotlin, kotlinx.serialization, kotlinx.coroutines, OkHttp (if used) | Gradle dependencies | Apache-2.0 | List generated from `gradle dependencies` before a release; not verified here. |
 | Minecraft, Forge, NeoForge, Fabric | downloaded by Gradle while building a user's mod | their own licenses | Not distributed in this repository. |
 
-The AFL-3.0 code and the GPL-3.0 generator data are separate files. The FSF lists AFL-3.0 as GPL-incompatible
-for combining into one program; here the generators are loaded as data, not linked into the code. This is a
-note, not legal advice.
+The Mobile Creator code is GPL-3.0-or-later, the same license family as the bundled MCreator generator plugins (GPL-3.0). The plugins are loaded as data files and keep their upstream notices. The texture pack is MIT.

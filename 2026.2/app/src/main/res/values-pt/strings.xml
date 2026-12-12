@@ -1030,7 +1030,7 @@
     <string name="legal_notice">O Mobile Creator é um projeto de código aberto desenvolvido de forma independente. Não é afiliado, apoiado nem associado à Pylo nem ao projeto oficial MCreator. Minecraft é uma marca registada da Mojang Studios.</string>
     <string name="about_title">ACERCA</string>
     <string name="about_subtitle">Mobile Creator, licença e notices</string>
-    <string name="about_license">Licenças: código e logótipo AFL-3.0 · texturas MIT · plugins de gerador incluídos GPL-3.0 (do MCreator). Veja LICENSE, ASSETS_LICENSE.md e THIRD_PARTY_NOTICES.md no código-fonte.</string>
+    <string name="about_license">Licenças: código e logótipo GPL-3.0-or-later · texturas MIT · plugins de gerador incluídos GPL-3.0 (do MCreator). Veja LICENSE, ASSETS_LICENSE.md e THIRD_PARTY_NOTICES.md no código-fonte.</string>
     <string name="runtime_dl_title">Transferências during configuração</string>
     <string name="runtime_dl_notice">O Mobile Creator pode transferir o ambiente de execução Java e a distribuição Gradle durante a configuração, para que os mods de Minecraft possam ser compilados diretamente no seu dispositivo Android. O ambiente Java vem do repositório de pacotes do Termux (packages.termux.dev, com o espelho cdimage.debian.org como alternativa) e o Gradle vem de services.gradle.org.\\n\\nEstes ficheiros são guardados no diretório privado de execução da aplicação e usados apenas para fornecer o ambiente de compilação. Os pacotes Java são verificados face aos valores SHA-256 do índice de pacotes do repositório e o Gradle face ao ficheiro SHA-256 publicado com ele; um ambiente só é marcado como pronto depois de realmente iniciado. Os ficheiros já presentes e verificados não são transferidos de novo. O progresso e a verificação são mostrados durante a configuração.</string>
     <string name="bug_title">Relatório Um Problema</string>
@@ -1091,8 +1091,8 @@
     <string name="license_pick_title">Escolher uma licença</string>
     <string name="about_licenses_btn">Licenças</string>
     <string name="licenses_title">Licenças</string>
-    <string name="licenses_afl_hint">O texto oficial da AFL-3.0 está publicado online; o botão abre-o.</string>
-    <string name="licenses_open_afl">Ler a AFL-3.0 online</string>
+    <string name="licenses_afl_hint">O texto oficial da GPL-3.0 está publicado online; o botão abre-o.</string>
+    <string name="licenses_open_afl">Ler a GPL-3.0 online</string>
     <string name="guide_open">Guia</string>
     <string name="guide_title">Guia</string>
     <string name="guide_t1">Espaços de trabalho</string>
@@ -1107,7 +1107,7 @@
     <string name="guide_b2">Adicione blocos, itens, armaduras, mobs, receitas e muito mais no separador Elementos.</string>
     <string name="guide_b3">Desenhe uma textura, escolha uma da biblioteca ou importe um ficheiro PNG. As camadas de armadura têm de ser 64×32.</string>
     <string name="guide_b6">As cópias de segurança são feitas automaticamente uma vez por dia e podem ser restauradas no separador Cópias de segurança. Os plugins adicionam geradores; um plugin que não indica que versão do MCreator suporta é apresentado como desconhecido.</string>
-    <string name="licenses_body">Código-fonte e logótipo do Mobile Creator: Academic Free License 3.0 (AFL-3.0).\n\nPacote de texturas: Licença MIT.\n\nPlugins de gerador incluídos (NeoForge 1.21.1 e 26.1.2): GPL-3.0, do projeto MCreator.\n\nAs bibliotecas de terceiros mantêm as suas próprias licenças (consulte THIRD_PARTY_NOTICES.md no código-fonte).</string>
+    <string name="licenses_body">Código-fonte e logótipo do Mobile Creator: Licença Pública Geral GNU 3.0 ou posterior (GPL-3.0-or-later).\n\nPacote de texturas: Licença MIT.\n\nPlugins de gerador incluídos (NeoForge 1.21.1 e 26.1.2): GPL-3.0, do projeto MCreator.\n\nAs bibliotecas de terceiros mantêm as suas próprias licenças (consulte THIRD_PARTY_NOTICES.md no código-fonte).</string>
     <string name="bug_include_log">Incluir o fim do último registo de compilação (texto técnico)</string>
     <string name="st_import">Importar um arquivo .nbt de estrutura (de um bloco de estrutura)</string>
     <string name="st_import_ok">%1$d blocos importados (%2$d × %3$d × %4$d).</string>

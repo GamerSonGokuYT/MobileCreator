@@ -1030,7 +1030,7 @@
     <string name="legal_notice">Mobile Creatorは独立して開発されたオープンソースプロジェクトです。PyloまたはMCreator公式プロジェクトとは提携、承認、関連はありません。MinecraftはMojang Studiosの商標です。</string>
     <string name="about_title">このアプリについて</string>
     <string name="about_subtitle">Mobile Creator, ライセンス と notices</string>
-    <string name="about_license">ライセンス: コードとロゴ AFL-3.0 · テクスチャ MIT · 同梱のジェネレータープラグイン GPL-3.0(MCreatorより)。ソースのLICENSE、ASSETS_LICENSE.md、THIRD_PARTY_NOTICES.mdを参照してください。</string>
+    <string name="about_license">ライセンス: コードとロゴ GPL-3.0-or-later · テクスチャ MIT · 同梱のジェネレータープラグイン GPL-3.0(MCreatorより)。ソースのLICENSE、ASSETS_LICENSE.md、THIRD_PARTY_NOTICES.mdを参照してください。</string>
     <string name="runtime_dl_title">Downloads during セットアップ</string>
     <string name="runtime_dl_notice">Mobile Creatorは、Android端末上で直接Minecraft MODをビルドできるよう、セットアップ中にJavaランタイムとGradleディストリビューションをダウンロードする場合があります。JavaランタイムはTermuxパッケージリポジトリ(packages.termux.dev、フォールバックとしてcdimage.debian.orgミラー)から、Gradleはservices.gradle.orgから取得します。\\n\\nこれらのファイルはアプリの非公開ランタイムディレクトリに保存され、ビルド環境の提供にのみ使われます。Javaパッケージはリポジトリのパッケージインデックスに記載のSHA-256値で、Gradleは同時に公開されるSHA-256ファイルで検証されます。ランタイムは実際に起動できた後にのみ準備完了と記録されます。すでに存在し検証済みのファイルは再ダウンロードされません。進行状況と検証はセットアップ中に表示されます。</string>
     <string name="bug_title">レポート A 問題</string>
@@ -1091,8 +1091,8 @@
     <string name="license_pick_title">ライセンスを選択</string>
     <string name="about_licenses_btn">ライセンス</string>
     <string name="licenses_title">ライセンス</string>
-    <string name="licenses_afl_hint">AFL-3.0 の公式テキストはオンラインで公開されています。ボタンで開きます。</string>
-    <string name="licenses_open_afl">AFL-3.0 をオンラインで読む</string>
+    <string name="licenses_afl_hint">GPL-3.0 の公式テキストはオンラインで公開されています。ボタンで開きます。</string>
+    <string name="licenses_open_afl">GPL-3.0 をオンラインで読む</string>
     <string name="guide_open">ガイド</string>
     <string name="guide_title">ガイド</string>
     <string name="guide_t1">ワークスペース</string>
@@ -1107,7 +1107,7 @@
     <string name="guide_b2">「エレメント」タブで、ブロック、アイテム、防具、モブ、レシピなどを追加できます。</string>
     <string name="guide_b3">テクスチャを描くか、ライブラリから選ぶか、PNG ファイルをインポートします。防具のレイヤーは 64×32 である必要があります。</string>
     <string name="guide_b6">バックアップは 1 日 1 回自動で作成され、「バックアップ」タブから復元できます。プラグインはジェネレーターを追加します。対応する MCreator のバージョンが記載されていないプラグインは「不明」と表示されます。</string>
-    <string name="licenses_body">Mobile Creator のソースコードとロゴ: Academic Free License 3.0 (AFL-3.0)。\n\nテクスチャパック: MIT ライセンス。\n\n同梱のジェネレータープラグイン(NeoForge 1.21.1 と 26.1.2): GPL-3.0、MCreator プロジェクト由来。\n\nサードパーティのライブラリはそれぞれ独自のライセンスを維持します(ソース内の THIRD_PARTY_NOTICES.md を参照)。</string>
+    <string name="licenses_body">Mobile Creator のソースコードとロゴ: GNU General Public License 3.0 以降 (GPL-3.0-or-later)。\n\nテクスチャパック: MIT ライセンス。\n\n同梱のジェネレータープラグイン(NeoForge 1.21.1 と 26.1.2): GPL-3.0、MCreator プロジェクト由来。\n\nサードパーティのライブラリはそれぞれ独自のライセンスを維持します(ソース内の THIRD_PARTY_NOTICES.md を参照)。</string>
     <string name="bug_include_log">最後のビルドログの末尾を含める（技術的なテキスト）</string>
     <string name="st_import">構造物の .nbt ファイルを読み込む (ストラクチャーブロックから)</string>
     <string name="st_import_ok">%1$d ブロックを読み込みました (%2$d × %3$d × %4$d)。</string>

@@ -1030,7 +1030,7 @@
     <string name="legal_notice">Mobile Creator — независимо разрабатываемый проект с открытым исходным кодом. Он не связан с Pylo или официальным проектом MCreator и не одобрен ими. Minecraft — товарный знак Mojang Studios.</string>
     <string name="about_title">О ПРИЛОЖЕНИИ</string>
     <string name="about_subtitle">Mobile Creator, лицензия и notices</string>
-    <string name="about_license">Лицензии: код и логотип AFL-3.0 · текстуры MIT · встроенные плагины генераторов GPL-3.0 (из MCreator). См. LICENSE, ASSETS_LICENSE.md и THIRD_PARTY_NOTICES.md в исходниках.</string>
+    <string name="about_license">Лицензии: код и логотип GPL-3.0-or-later · текстуры MIT · встроенные плагины генераторов GPL-3.0 (из MCreator). См. LICENSE, ASSETS_LICENSE.md и THIRD_PARTY_NOTICES.md в исходниках.</string>
     <string name="runtime_dl_title">Downloads during настройка</string>
     <string name="runtime_dl_notice">Mobile Creator может загрузить среду Java и дистрибутив Gradle во время настройки, чтобы моды Minecraft собирались прямо на вашем Android-устройстве. Среда Java загружается из репозитория пакетов Termux (packages.termux.dev, запасное зеркало cdimage.debian.org), а Gradle — с services.gradle.org.\\n\\nЭти файлы хранятся в закрытом каталоге среды выполнения приложения и используются только для среды сборки. Пакеты Java проверяются по SHA-256 из индекса пакетов репозитория, а Gradle — по опубликованному вместе с ним файлу SHA-256; среда помечается готовой, только если она действительно запущена. Уже имеющиеся проверенные файлы повторно не загружаются. Ход загрузки и проверки показывается во время настройки.</string>
     <string name="bug_title">отчёт проблема</string>
@@ -1098,9 +1098,9 @@
     <string name="el_egg_dot_color">Цвет пятен яйца призыва (#RRGGBB)</string>
     <string name="about_licenses_btn">Лицензии</string>
     <string name="licenses_title">Лицензии</string>
-    <string name="licenses_body">Исходный код и логотип Mobile Creator: Academic Free License 3.0 (AFL-3.0).\n\nНабор текстур: лицензия MIT.\n\nВстроенные плагины генераторов (NeoForge 1.21.1, 26.1.2 и 26.3): GPL-3.0, из проекта MCreator.\n\nСторонние библиотеки сохраняют свои лицензии (см. THIRD_PARTY_NOTICES.md в исходном коде).</string>
-    <string name="licenses_afl_hint">Официальный текст AFL-3.0 опубликован в интернете; кнопка открывает его.</string>
-    <string name="licenses_open_afl">Читать AFL-3.0 онлайн</string>
+    <string name="licenses_body">Исходный код и логотип Mobile Creator: GNU General Public License 3.0 или новее (GPL-3.0-or-later).\n\nНабор текстур: лицензия MIT.\n\nВстроенные плагины генераторов (NeoForge 1.21.1, 26.1.2 и 26.3): GPL-3.0, из проекта MCreator.\n\nСторонние библиотеки сохраняют свои лицензии (см. THIRD_PARTY_NOTICES.md в исходном коде).</string>
+    <string name="licenses_afl_hint">Официальный текст GPL-3.0 опубликован в интернете; кнопка открывает его.</string>
+    <string name="licenses_open_afl">Читать GPL-3.0 онлайн</string>
     <string name="guide_open">Руководство</string>
     <string name="guide_title">Руководство</string>
     <string name="guide_t1">Рабочие области</string>

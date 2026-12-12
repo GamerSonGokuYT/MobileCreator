@@ -1030,7 +1030,7 @@
     <string name="legal_notice">Mobile Creator adalah proyek open-source yang dikembangkan secara independen. Proyek ini tidak berafiliasi, didukung, atau terkait dengan Pylo maupun proyek MCreator resmi. Minecraft adalah merek dagang Mojang Studios.</string>
     <string name="about_title">TENTANG</string>
     <string name="about_subtitle">Mobile Creator, lisensi dan notices</string>
-    <string name="about_license">Lisensi: kode dan logo AFL-3.0 · tekstur MIT · plugin generator bawaan GPL-3.0 (dari MCreator). Lihat LICENSE, ASSETS_LICENSE.md, dan THIRD_PARTY_NOTICES.md di sumber.</string>
+    <string name="about_license">Lisensi: kode dan logo GPL-3.0-or-later · tekstur MIT · plugin generator bawaan GPL-3.0 (dari MCreator). Lihat LICENSE, ASSETS_LICENSE.md, dan THIRD_PARTY_NOTICES.md di sumber.</string>
     <string name="runtime_dl_title">Downloads during penyiapan</string>
     <string name="runtime_dl_notice">Mobile Creator dapat mengunduh runtime Java dan distribusi Gradle saat penyiapan agar mod Minecraft dapat dibangun langsung di perangkat Android Anda. Runtime Java berasal dari repositori paket Termux (packages.termux.dev, dengan mirror cdimage.debian.org sebagai cadangan) dan Gradle berasal dari services.gradle.org.\\n\\nFile-file ini disimpan di direktori runtime privat aplikasi dan hanya dipakai untuk menyediakan lingkungan build. Paket Java diperiksa terhadap nilai SHA-256 dari indeks paket repositori dan Gradle terhadap file SHA-256 yang diterbitkan bersamanya; runtime hanya ditandai siap setelah benar-benar dijalankan. File yang sudah ada dan terverifikasi tidak diunduh lagi. Kemajuan dan verifikasi ditampilkan saat penyiapan.</string>
     <string name="bug_title">Laporan Masalah</string>
@@ -1091,8 +1091,8 @@
     <string name="license_pick_title">Pilih lisensi</string>
     <string name="about_licenses_btn">Lisensi</string>
     <string name="licenses_title">Lisensi</string>
-    <string name="licenses_afl_hint">Teks resmi AFL-3.0 dipublikasikan secara daring; tombol ini membukanya.</string>
-    <string name="licenses_open_afl">Baca AFL-3.0 secara daring</string>
+    <string name="licenses_afl_hint">Teks resmi GPL-3.0 dipublikasikan secara daring; tombol ini membukanya.</string>
+    <string name="licenses_open_afl">Baca GPL-3.0 secara daring</string>
     <string name="guide_open">Panduan</string>
     <string name="guide_title">Panduan</string>
     <string name="guide_t1">Ruang kerja</string>
@@ -1107,7 +1107,7 @@
     <string name="guide_b2">Tambahkan blok, item, armor, mob, resep, dan lainnya di tab Elemen.</string>
     <string name="guide_b3">Gambar tekstur, pilih dari pustaka, atau impor file PNG. Lapisan armor harus berukuran 64×32.</string>
     <string name="guide_b6">Cadangan dibuat otomatis sekali sehari dan dapat dipulihkan di tab Cadangan. Plugin menambahkan generator; plugin yang tidak menyebutkan versi MCreator yang didukungnya ditampilkan sebagai tidak diketahui.</string>
-    <string name="licenses_body">Kode sumber dan logo Mobile Creator: Academic Free License 3.0 (AFL-3.0).\n\nPaket tekstur: Lisensi MIT.\n\nPlugin generator bawaan (NeoForge 1.21.1 dan 26.1.2): GPL-3.0, dari proyek MCreator.\n\nPustaka pihak ketiga tetap memakai lisensinya masing-masing (lihat THIRD_PARTY_NOTICES.md di sumber).</string>
+    <string name="licenses_body">Kode sumber dan logo Mobile Creator: GNU General Public License 3.0 atau yang lebih baru (GPL-3.0-or-later).\n\nPaket tekstur: Lisensi MIT.\n\nPlugin generator bawaan (NeoForge 1.21.1 dan 26.1.2): GPL-3.0, dari proyek MCreator.\n\nPustaka pihak ketiga tetap memakai lisensinya masing-masing (lihat THIRD_PARTY_NOTICES.md di sumber).</string>
     <string name="bug_include_log">Sertakan bagian akhir log build terakhir (teks teknis)</string>
     <string name="st_import">Impor berkas struktur .nbt (dari blok struktur)</string>
     <string name="st_import_ok">%1$d blok diimpor (%2$d × %3$d × %4$d).</string>

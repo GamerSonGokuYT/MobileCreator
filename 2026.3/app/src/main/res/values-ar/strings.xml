@@ -1030,7 +1030,7 @@
     <string name="legal_notice">Mobile Creator مشروع مفتوح المصدر مطوَّر بشكل مستقل. وهو غير تابع لـ Pylo أو لمشروع MCreator الرسمي ولا مدعوم أو مرتبط بهما. Minecraft علامة تجارية لشركة Mojang Studios.</string>
     <string name="about_title">حول</string>
     <string name="about_subtitle">Mobile Creator, ترخيص و notices</string>
-    <string name="about_license">التراخيص: الكود والشعار AFL-3.0 · الخامات MIT · إضافات المولّد المضمّنة GPL-3.0 (من MCreator). راجع LICENSE وASSETS_LICENSE.md وTHIRD_PARTY_NOTICES.md في المصدر.</string>
+    <string name="about_license">التراخيص: الكود والشعار GPL-3.0-or-later · الخامات MIT · إضافات المولّد المضمّنة GPL-3.0 (من MCreator). راجع LICENSE وASSETS_LICENSE.md وTHIRD_PARTY_NOTICES.md في المصدر.</string>
     <string name="runtime_dl_title">Downloads during إعداد</string>
     <string name="runtime_dl_notice">قد ينزّل Mobile Creator بيئة Java وتوزيعة Gradle أثناء الإعداد لبناء مودات Minecraft مباشرةً على جهاز Android. تأتي بيئة Java من مستودع حزم Termux (packages.termux.dev، مع مرآة cdimage.debian.org كخيار احتياطي) ويأتي Gradle من services.gradle.org.\\n\\nتُخزَّن هذه الملفات في مجلد التشغيل الخاص بالتطبيق وتُستخدم فقط لتوفير بيئة البناء. تُفحص حزم Java مقابل قيم SHA-256 في فهرس حزم المستودع، ويُفحص Gradle مقابل ملف SHA-256 المنشور معه؛ ولا تُعلَّم البيئة جاهزة إلا بعد تشغيلها فعليًا. لا تُنزَّل الملفات الموجودة والمتحقق منها مرة أخرى. يظهر التقدم والتحقق أثناء الإعداد.</string>
     <string name="bug_title">تقرير A مشكلة</string>
@@ -1098,9 +1098,9 @@
     <string name="el_egg_dot_color">لون بقع بيضة الاستدعاء (#RRGGBB)</string>
     <string name="about_licenses_btn">التراخيص</string>
     <string name="licenses_title">التراخيص</string>
-    <string name="licenses_body">الشيفرة المصدرية وشعار Mobile Creator: رخصة Academic Free License 3.0 (AFL-3.0).\n\nحزمة الخامات: رخصة MIT.\n\nإضافات المولّدات المضمّنة (NeoForge 1.21.1 و26.1.2 و26.3): GPL-3.0، من مشروع MCreator.\n\nتحتفظ مكتبات الأطراف الثالثة برخصها الخاصة (راجع THIRD_PARTY_NOTICES.md في المصدر).</string>
-    <string name="licenses_afl_hint">نص AFL-3.0 الرسمي منشور على الإنترنت؛ يفتحه هذا الزر.</string>
-    <string name="licenses_open_afl">اقرأ AFL-3.0 على الإنترنت</string>
+    <string name="licenses_body">الشيفرة المصدرية وشعار Mobile Creator: رخصة جنو العامة الإصدار 3.0 أو أحدث (GPL-3.0-or-later).\n\nحزمة الخامات: رخصة MIT.\n\nإضافات المولّدات المضمّنة (NeoForge 1.21.1 و26.1.2 و26.3): GPL-3.0، من مشروع MCreator.\n\nتحتفظ مكتبات الأطراف الثالثة برخصها الخاصة (راجع THIRD_PARTY_NOTICES.md في المصدر).</string>
+    <string name="licenses_afl_hint">نص GPL-3.0 الرسمي منشور على الإنترنت؛ يفتحه هذا الزر.</string>
+    <string name="licenses_open_afl">اقرأ GPL-3.0 على الإنترنت</string>
     <string name="guide_open">الدليل</string>
     <string name="guide_title">الدليل</string>
     <string name="guide_t1">مساحات العمل</string>

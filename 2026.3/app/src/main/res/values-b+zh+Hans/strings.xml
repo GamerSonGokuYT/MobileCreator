@@ -1030,7 +1030,7 @@
     <string name="legal_notice">Mobile Creator 是独立开发的开源项目,与 Pylo 或官方 MCreator 项目没有任何隶属、认可或关联。Minecraft 是 Mojang Studios 的商标。</string>
     <string name="about_title">关于</string>
     <string name="about_subtitle">Mobile Creator, 许可证 和 notices</string>
-    <string name="about_license">许可证:代码和标志 AFL-3.0 · 纹理 MIT · 内置生成器插件 GPL-3.0(来自 MCreator)。详见源码中的 LICENSE、ASSETS_LICENSE.md 和 THIRD_PARTY_NOTICES.md。</string>
+    <string name="about_license">许可证:代码和标志 GPL-3.0-or-later · 纹理 MIT · 内置生成器插件 GPL-3.0(来自 MCreator)。详见源码中的 LICENSE、ASSETS_LICENSE.md 和 THIRD_PARTY_NOTICES.md。</string>
     <string name="runtime_dl_title">Downloads during 设置</string>
     <string name="runtime_dl_notice">Mobile Creator 可能会在设置期间下载 Java 运行时和 Gradle 发行版,以便直接在你的 Android 设备上构建 Minecraft 模组。Java 运行时来自 Termux 软件包仓库(packages.termux.dev,备用镜像为 cdimage.debian.org),Gradle 来自 services.gradle.org。\\n\\n这些文件存储在应用的私有运行时目录中,仅用于提供构建环境。Java 软件包会对照仓库软件包索引中的 SHA-256 值进行校验,Gradle 则对照随之发布的 SHA-256 文件校验;只有在运行时实际启动成功后才会标记为就绪。已存在且已验证的文件不会重复下载。设置期间会显示进度和验证情况。</string>
     <string name="bug_title">报告 A 问题</string>
@@ -1098,9 +1098,9 @@
     <string name="el_egg_dot_color">刷怪蛋斑点颜色 (#RRGGBB)</string>
     <string name="about_licenses_btn">许可证</string>
     <string name="licenses_title">许可证</string>
-    <string name="licenses_body">Mobile Creator 源代码与标志：Academic Free License 3.0 (AFL-3.0)。\n\n纹理包：MIT 许可证。\n\n内置生成器插件（NeoForge 1.21.1、26.1.2 和 26.3）：GPL-3.0，来自 MCreator 项目。\n\n第三方库保留各自的许可证（见源代码中的 THIRD_PARTY_NOTICES.md）。</string>
-    <string name="licenses_afl_hint">AFL-3.0 官方文本已在网上发布；按钮会打开它。</string>
-    <string name="licenses_open_afl">在线阅读 AFL-3.0</string>
+    <string name="licenses_body">Mobile Creator 源代码和标志：GNU 通用公共许可证 3.0 或更高版本 (GPL-3.0-or-later)。\n\n纹理包：MIT 许可证。\n\n内置生成器插件（NeoForge 1.21.1、26.1.2 和 26.3）：GPL-3.0，来自 MCreator 项目。\n\n第三方库保留各自的许可证（见源代码中的 THIRD_PARTY_NOTICES.md）。</string>
+    <string name="licenses_afl_hint">GPL-3.0 官方文本已在网上发布；按钮会打开它。</string>
+    <string name="licenses_open_afl">在线阅读 GPL-3.0</string>
     <string name="guide_open">指南</string>
     <string name="guide_title">指南</string>
     <string name="guide_t1">工作区</string>

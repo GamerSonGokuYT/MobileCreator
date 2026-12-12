@@ -1030,7 +1030,7 @@
     <string name="legal_notice">Mobile Creator is an independently developed open-source project. It is not affiliated with, endorsed by, or associated with Pylo or the official MCreator project. Minecraft is a trademark of Mojang Studios.</string>
     <string name="about_title">ABOUT</string>
     <string name="about_subtitle">Mobile Creator, license and notices</string>
-    <string name="about_license">Licenses: code and logo AFL-3.0 · textures MIT · bundled generator plugins GPL-3.0 (from MCreator). See LICENSE, ASSETS_LICENSE.md and THIRD_PARTY_NOTICES.md in the source.</string>
+    <string name="about_license">Licenses: code and logo GPL-3.0-or-later · textures MIT · bundled generator plugins GPL-3.0 (from MCreator). See LICENSE, ASSETS_LICENSE.md and THIRD_PARTY_NOTICES.md in the source.</string>
     <string name="runtime_dl_title">Downloads during setup</string>
     <string name="runtime_dl_notice">Mobile Creator may download the Java runtime and the Gradle distribution during setup so Minecraft mods can be built directly on your Android device. The Java runtime comes from the Termux package repository (packages.termux.dev, with the cdimage.debian.org mirror as a fallback) and Gradle comes from services.gradle.org.\\n\\nThese files are stored in the application\'s private runtime directory and are used only to provide the build environment. Java packages are checked against the SHA-256 values of the repository\'s package index and Gradle against the SHA-256 file published with it; a runtime is only marked ready after it has actually been started. Files that are already present and verified are not downloaded again. Progress and verification are shown during setup.</string>
     <string name="bug_title">REPORT A PROBLEM</string>
@@ -1091,8 +1091,8 @@
     <string name="license_pick_title">Choose a license</string>
     <string name="about_licenses_btn">Licenses</string>
     <string name="licenses_title">Licenses</string>
-    <string name="licenses_afl_hint">The official AFL-3.0 text is published online; the button opens it.</string>
-    <string name="licenses_open_afl">Read AFL-3.0 online</string>
+    <string name="licenses_afl_hint">The official GPL-3.0 text is published online; the button opens it.</string>
+    <string name="licenses_open_afl">Read GPL-3.0 online</string>
     <string name="guide_open">Guide</string>
     <string name="guide_title">Guide</string>
     <string name="guide_t1">Workspaces</string>
@@ -1107,7 +1107,7 @@
     <string name="guide_b2">Add blocks, items, armor, mobs, recipes and more in the Elements tab.</string>
     <string name="guide_b3">Draw a texture, pick one from the library or import a PNG file. Armor layers must be 64×32.</string>
     <string name="guide_b6">Backups are made automatically once a day and can be restored in the Backups tab. Plugins add generators; a plugin that does not say which MCreator version it supports is shown as unknown.</string>
-    <string name="licenses_body">Mobile Creator source code and logo: Academic Free License 3.0 (AFL-3.0).\n\nTexture pack: MIT License.\n\nBundled generator plugins (NeoForge 1.21.1 and 26.1.2): GPL-3.0, from the MCreator project.\n\nThird-party libraries keep their own licenses (see THIRD_PARTY_NOTICES.md in the source).</string>
+    <string name="licenses_body">Mobile Creator source code and logo: GNU General Public License 3.0 or later (GPL-3.0-or-later).\n\nTexture pack: MIT License.\n\nBundled generator plugins (NeoForge 1.21.1 and 26.1.2): GPL-3.0, from the MCreator project.\n\nThird-party libraries keep their own licenses (see THIRD_PARTY_NOTICES.md in the source).</string>
     <string name="bug_include_log">Include the end of the last build log (technical text)</string>
     <string name="st_import">Import a structure .nbt file (from a structure block)</string>
     <string name="st_import_ok">Imported %1$d blocks (%2$d × %3$d × %4$d).</string>

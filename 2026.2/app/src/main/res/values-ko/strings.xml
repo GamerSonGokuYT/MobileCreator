@@ -1030,7 +1030,7 @@
     <string name="legal_notice">Mobile Creator는 독립적으로 개발된 오픈 소스 프로젝트입니다. Pylo 또는 공식 MCreator 프로젝트와 제휴, 보증, 관련이 없습니다. Minecraft는 Mojang Studios의 상표입니다.</string>
     <string name="about_title">정보</string>
     <string name="about_subtitle">Mobile Creator, 라이선스 및 notices</string>
-    <string name="about_license">라이선스: 코드와 로고 AFL-3.0 · 텍스처 MIT · 포함된 생성기 플러그인 GPL-3.0(MCreator 제공). 소스의 LICENSE, ASSETS_LICENSE.md, THIRD_PARTY_NOTICES.md를 참고하세요.</string>
+    <string name="about_license">라이선스: 코드와 로고 GPL-3.0-or-later · 텍스처 MIT · 포함된 생성기 플러그인 GPL-3.0(MCreator 제공). 소스의 LICENSE, ASSETS_LICENSE.md, THIRD_PARTY_NOTICES.md를 참고하세요.</string>
     <string name="runtime_dl_title">Downloads during 설정</string>
     <string name="runtime_dl_notice">Mobile Creator는 Android 기기에서 직접 Minecraft 모드를 빌드할 수 있도록 설정 중에 Java 런타임과 Gradle 배포판을 다운로드할 수 있습니다. Java 런타임은 Termux 패키지 저장소(packages.termux.dev, 대체로 cdimage.debian.org 미러)에서, Gradle은 services.gradle.org에서 받습니다.\\n\\n이 파일들은 앱의 비공개 런타임 디렉터리에 저장되며 빌드 환경을 제공하는 데만 사용됩니다. Java 패키지는 저장소 패키지 색인의 SHA-256 값으로, Gradle은 함께 게시된 SHA-256 파일로 검증하며, 런타임은 실제로 실행에 성공한 뒤에만 준비 완료로 표시됩니다. 이미 있고 검증된 파일은 다시 다운로드하지 않습니다. 진행 상황과 검증 결과는 설정 중에 표시됩니다.</string>
     <string name="bug_title">보고서 A 문제</string>
@@ -1091,8 +1091,8 @@
     <string name="license_pick_title">라이선스 선택</string>
     <string name="about_licenses_btn">라이선스</string>
     <string name="licenses_title">라이선스</string>
-    <string name="licenses_afl_hint">공식 AFL-3.0 전문은 온라인에 공개되어 있으며, 버튼을 누르면 열립니다.</string>
-    <string name="licenses_open_afl">AFL-3.0 온라인으로 읽기</string>
+    <string name="licenses_afl_hint">공식 GPL-3.0 전문은 온라인에 공개되어 있으며, 버튼을 누르면 열립니다.</string>
+    <string name="licenses_open_afl">GPL-3.0 온라인으로 읽기</string>
     <string name="guide_open">가이드</string>
     <string name="guide_title">가이드</string>
     <string name="guide_t1">작업 공간</string>
@@ -1107,7 +1107,7 @@
     <string name="guide_b2">요소 탭에서 블록, 아이템, 방어구, 몹, 제작법 등을 추가하세요.</string>
     <string name="guide_b3">텍스처를 그리거나, 라이브러리에서 고르거나, PNG 파일을 가져오세요. 방어구 레이어는 64×32여야 합니다.</string>
     <string name="guide_b6">백업은 하루에 한 번 자동으로 생성되며 백업 탭에서 복원할 수 있습니다. 플러그인은 생성기를 추가하며, 지원하는 MCreator 버전을 밝히지 않은 플러그인은 알 수 없음으로 표시됩니다.</string>
-    <string name="licenses_body">Mobile Creator 소스 코드와 로고: Academic Free License 3.0 (AFL-3.0).\n\n텍스처 팩: MIT 라이선스.\n\n포함된 생성기 플러그인(NeoForge 1.21.1 및 26.1.2): GPL-3.0, MCreator 프로젝트 제공.\n\n서드파티 라이브러리는 각자의 라이선스를 유지합니다(소스의 THIRD_PARTY_NOTICES.md 참조).</string>
+    <string name="licenses_body">Mobile Creator 소스 코드와 로고: GNU 일반 공중 사용 허가서 3.0 이상 (GPL-3.0-or-later).\n\n텍스처 팩: MIT 라이선스.\n\n포함된 생성기 플러그인(NeoForge 1.21.1 및 26.1.2): GPL-3.0, MCreator 프로젝트 제공.\n\n서드파티 라이브러리는 각자의 라이선스를 유지합니다(소스의 THIRD_PARTY_NOTICES.md 참조).</string>
     <string name="bug_include_log">마지막 빌드 로그의 끝부분 포함(기술 텍스트)</string>
     <string name="st_import">구조물 .nbt 파일 가져오기 (구조 블록에서)</string>
     <string name="st_import_ok">블록 %1$d개를 가져왔습니다 (%2$d × %3$d × %4$d).</string>

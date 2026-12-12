@@ -1030,7 +1030,7 @@
     <string name="legal_notice">Mobile Creator è un progetto open source sviluppato in modo indipendente. Non è affiliato a, approvato da né associato a Pylo o al progetto ufficiale MCreator. Minecraft è un marchio di Mojang Studios.</string>
     <string name="about_title">INFO</string>
     <string name="about_subtitle">Mobile Creator, licenza e notices</string>
-    <string name="about_license">Licenze: codice e logo AFL-3.0 · texture MIT · plugin generatore inclusi GPL-3.0 (da MCreator). Vedi LICENSE, ASSETS_LICENSE.md e THIRD_PARTY_NOTICES.md nei sorgenti.</string>
+    <string name="about_license">Licenze: codice e logo GPL-3.0-or-later · texture MIT · plugin generatore inclusi GPL-3.0 (da MCreator). Vedi LICENSE, ASSETS_LICENSE.md e THIRD_PARTY_NOTICES.md nei sorgenti.</string>
     <string name="runtime_dl_title">Downloads during configurazione</string>
     <string name="runtime_dl_notice">Mobile Creator può scaricare il runtime Java e la distribuzione Gradle durante la configurazione, così da compilare mod di Minecraft direttamente sul tuo dispositivo Android. Il runtime Java proviene dal repository di pacchetti Termux (packages.termux.dev, con il mirror cdimage.debian.org come alternativa) e Gradle proviene da services.gradle.org.\\n\\nQuesti file sono salvati nella cartella runtime privata dell\'app e servono solo a fornire l\'ambiente di compilazione. I pacchetti Java sono verificati con i valori SHA-256 dell\'indice dei pacchetti del repository e Gradle con il file SHA-256 pubblicato insieme; un runtime è segnato come pronto solo dopo essere stato effettivamente avviato. I file già presenti e verificati non vengono scaricati di nuovo. Avanzamento e verifica sono mostrati durante la configurazione.</string>
     <string name="bug_title">Rapporto Un Problema</string>
@@ -1098,9 +1098,9 @@
     <string name="el_egg_dot_color">Colore delle macchie dell\'uovo generatore (#RRGGBB)</string>
     <string name="about_licenses_btn">Licenze</string>
     <string name="licenses_title">Licenze</string>
-    <string name="licenses_body">Codice sorgente e logo di Mobile Creator: Academic Free License 3.0 (AFL-3.0).\n\nPacchetto di texture: licenza MIT.\n\nPlugin di generatore inclusi (NeoForge 1.21.1, 26.1.2 e 26.3): GPL-3.0, dal progetto MCreator.\n\nLe librerie di terze parti mantengono le proprie licenze (vedi THIRD_PARTY_NOTICES.md nel sorgente).</string>
-    <string name="licenses_afl_hint">Il testo ufficiale della AFL-3.0 è pubblicato online; il pulsante lo apre.</string>
-    <string name="licenses_open_afl">Leggi la AFL-3.0 online</string>
+    <string name="licenses_body">Codice sorgente e logo di Mobile Creator: GNU General Public License 3.0 o successiva (GPL-3.0-or-later).\n\nPacchetto di texture: licenza MIT.\n\nPlugin di generatore inclusi (NeoForge 1.21.1, 26.1.2 e 26.3): GPL-3.0, dal progetto MCreator.\n\nLe librerie di terze parti mantengono le proprie licenze (vedi THIRD_PARTY_NOTICES.md nel sorgente).</string>
+    <string name="licenses_afl_hint">Il testo ufficiale della GPL-3.0 è pubblicato online; il pulsante lo apre.</string>
+    <string name="licenses_open_afl">Leggi la GPL-3.0 online</string>
     <string name="guide_open">Guida</string>
     <string name="guide_title">Guida</string>
     <string name="guide_t1">Aree di lavoro</string>

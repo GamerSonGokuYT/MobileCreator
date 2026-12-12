@@ -100,7 +100,7 @@ ZIP extraction rejects path traversal, absolute paths, duplicate names and suspi
 
 ## 16. License
 
-* **Source code and logo/icons:** Academic Free License 3.0 (AFL-3.0) — `LICENSE` (official, unmodified AFL-3.0 text).
+* **Source code and logo/icons:** GNU General Public License 3.0 or later (GPL-3.0-or-later) — `LICENSE`.
 * **Texture pack:** MIT — `LICENSES/MIT.txt`.
 * **Bundled generator plugins (from MCreator):** GPL-3.0 — `LICENSES/GPL-3.0.txt`.
 * Details and open items: `ASSETS_LICENSE.md`, `THIRD_PARTY_NOTICES.md`.
@@ -112,5 +112,5 @@ or `:generators`, and do not rename MCreator-format technical identifiers for br
 
 ## 18. F-Droid readiness
 
-`fastlane/metadata/android/{en-US,tr-TR}` exists. **Not claimed:** inclusion in F-Droid. Open blockers: unconfirmed texture/generator provenance (`ASSETS_LICENSE.md`), `targetSdk 28`, and an unrun
+`fastlane/metadata/android/{en-US,tr-TR}` exists. F-Droid build recipes: `fdroid/`. **Not claimed:** inclusion in F-Droid. Open blockers: unconfirmed texture/generator provenance (`ASSETS_LICENSE.md`), `targetSdk 28`, and an unrun
 `assembleDebug`/`lintDebug` in the authoring environment.
