@@ -1292,4 +1292,6 @@
     <string name="tex_face_front">Faccia frontale</string>
     <string name="tex_face_right">Faccia destra</string>
     <string name="tex_face_back">Faccia posteriore</string>
+    <string name="license_pick">Scegli</string>
+    <string name="license_pick_title">Scegli una licenza</string>
 </resources>

@@ -1292,4 +1292,6 @@
     <string name="tex_face_front">Передня грань</string>
     <string name="tex_face_right">Права грань</string>
     <string name="tex_face_back">Задня грань</string>
+    <string name="license_pick">Обрати</string>
+    <string name="license_pick_title">Оберіть ліцензію</string>
 </resources>

@@ -1292,4 +1292,6 @@
     <string name="tex_face_front">Mặt trước</string>
     <string name="tex_face_right">Mặt phải</string>
     <string name="tex_face_back">Mặt sau</string>
+    <string name="license_pick">Chọn</string>
+    <string name="license_pick_title">Chọn giấy phép</string>
 </resources>

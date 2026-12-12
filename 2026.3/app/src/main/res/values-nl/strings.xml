@@ -1292,4 +1292,6 @@
     <string name="tex_face_front">Voorkant</string>
     <string name="tex_face_right">Rechterkant</string>
     <string name="tex_face_back">Achterkant</string>
+    <string name="license_pick">Kies</string>
+    <string name="license_pick_title">Kies een licentie</string>
 </resources>

@@ -1292,4 +1292,6 @@
     <string name="tex_face_front">앞면</string>
     <string name="tex_face_right">오른쪽 면</string>
     <string name="tex_face_back">뒷면</string>
+    <string name="license_pick">선택</string>
+    <string name="license_pick_title">라이선스 선택</string>
 </resources>

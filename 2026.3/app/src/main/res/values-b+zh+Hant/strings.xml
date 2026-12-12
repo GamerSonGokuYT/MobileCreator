@@ -1292,4 +1292,6 @@
     <string name="tex_face_front">前面</string>
     <string name="tex_face_right">右面</string>
     <string name="tex_face_back">後面</string>
+    <string name="license_pick">選擇</string>
+    <string name="license_pick_title">選擇授權條款</string>
 </resources>

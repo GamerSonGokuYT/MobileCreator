@@ -1292,4 +1292,6 @@
     <string name="tex_face_front">सामने का फलक</string>
     <string name="tex_face_right">दायाँ फलक</string>
     <string name="tex_face_back">पिछला फलक</string>
+    <string name="license_pick">चुनें</string>
+    <string name="license_pick_title">लाइसेंस चुनें</string>
 </resources>

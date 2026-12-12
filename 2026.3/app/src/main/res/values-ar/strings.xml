@@ -1292,4 +1292,6 @@
     <string name="tex_face_front">الوجه الأمامي</string>
     <string name="tex_face_right">الوجه الأيمن</string>
     <string name="tex_face_back">الوجه الخلفي</string>
+    <string name="license_pick">اختيار</string>
+    <string name="license_pick_title">اختر ترخيصًا</string>
 </resources>
