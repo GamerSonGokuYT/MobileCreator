@@ -8,6 +8,7 @@ import app.mcreatormobile.MobileCreatorApp
 import app.mcreatormobile.ui.common.UiEvent
 import app.mcreatormobile.ui.common.userMessage
 import app.mcreatormobile.workspace.codegen.ftl.GeneratorPack
+import app.mcreatormobile.workspace.codegen.ftl.VanillaItems
 import app.mcreatormobile.workspace.elements.ElementEntry
 import app.mcreatormobile.workspace.elements.ElementError
 import app.mcreatormobile.workspace.elements.ElementStore
@@ -118,7 +119,7 @@ class ElementsViewModel(app: Application, handle: SavedStateHandle) : AndroidVie
             } ?: return@io
             val pack = try { GeneratorPack(c.plugins.generatorSearchDirs(owner.id), gen.id) } catch (e: Exception) { null }
             _definitions.value = try { pack?.usableDefinitionNames() } catch (e: Exception) { null }
-            if (pack != null) _vanilla.value = app.mcreatormobile.workspace.codegen.ftl.VanillaItems.of(pack)
+            if (pack != null) _vanilla.value = VanillaItems.of(pack)
         }
     }
 
