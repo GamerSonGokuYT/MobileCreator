@@ -1,0 +1,34 @@
+Mobile Creator is an independently developed open-source Minecraft mod studio for Android phones and tablets. Create a mod workspace, design its elements, generate the source code and build the mod JAR directly on your device.
+
+<b>Mod development on Android</b>
+Built with Kotlin and Jetpack Compose as a multi-module project. No computer is needed for the editing, code generation and build steps.
+
+<b>Workspace management</b>
+Create, duplicate, back up, restore, import and export workspaces. Your project files stay in the app's own storage.
+
+<b>Element editing</b>
+Items, food, tools, armor, blocks, living entities, recipes, loot tables, enchantments, potions, creative tabs, paintings and more, plus a procedure editor and a loot table editor.
+
+<b>Generator system</b>
+Source code is produced from generator plugins (FreeMarker templates). NeoForge 26.3 and NeoForge 1.21.1 generators are bundled; further generator plugins can be imported.
+
+<b>Java and Gradle</b>
+The app manages its own Java runtime and Gradle distribution. They are downloaded during setup (Java from the Termux package repository, Gradle from services.gradle.org), checked with SHA-256 and test-started before use.
+
+<b>Building mods</b>
+Generate sources, run Gradle and export the finished JAR to your Downloads folder or a folder you choose. Build failures are explained in plain language.
+
+<b>Texture editing</b>
+Pixel-art editor with zoom, grid, undo/redo and transparency, a texture library, 3D preview and 3D painting for mobs, recolor tools and armor layer import.
+
+<b>Plugin management</b>
+Import generator plugins as ZIP files. Plugins are only read as data; desktop Java plugin code is never executed.
+
+<b>Open source</b>
+Source code under the Academic Free License 3.0, textures under MIT, bundled generator plugins under GPL-3.0.
+
+<b>Known limitations</b>
+Not feature-equivalent to desktop MCreator. Building real mods needs a lot of free storage, memory and a working internet connection for the first setup; builds on low-memory devices can fail. Not every element type exists for every generator.
+
+<b>Independent project notice</b>
+Mobile Creator is an independently developed open-source project. It is not affiliated with, endorsed by, or associated with Pylo or the official MCreator project. Minecraft is a trademark of Mojang Studios.

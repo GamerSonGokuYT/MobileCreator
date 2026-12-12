@@ -1,0 +1,493 @@
+action_result_type	value	ActionResultType			type	mcelements
+advancement_isequalto	value	Boolean			achievement	logicoperations
+block_add	stmt	-	block:MCItemBlock,x:Number,y:Number,z:Number			blockactions
+block_energy_can_extract	value	Boolean	x:Number,y:Number,z:Number,direction:Direction/Null			energyandfluid
+block_energy_can_receive	value	Boolean	x:Number,y:Number,z:Number,direction:Direction/Null			energyandfluid
+block_energy_check_extract	value	Number	x:Number,y:Number,z:Number,amount:Number,direction:Direction/Null			energyandfluid
+block_energy_check_receive	value	Number	x:Number,y:Number,z:Number,amount:Number,direction:Direction/Null			energyandfluid
+block_energy_extract	stmt	-	x:Number,y:Number,z:Number,amount:Number,direction:Direction/Null			energyandfluid
+block_energy_get	value	Number	x:Number,y:Number,z:Number,direction:Direction/Null			energyandfluid
+block_energy_get_max	value	Number	x:Number,y:Number,z:Number,direction:Direction/Null			energyandfluid
+block_energy_receive	stmt	-	x:Number,y:Number,z:Number,amount:Number,direction:Direction/Null			energyandfluid
+block_fluid_to_bucket	value	MCItem	block:MCItemBlock			itemdata
+block_fluidtank_check_drain	value	Number	x:Number,y:Number,z:Number,amount:Number,direction:Direction/Null			energyandfluid
+block_fluidtank_check_fill	value	Number	x:Number,y:Number,z:Number,amount:Number,direction:Direction/Null		fluid	energyandfluid
+block_fluidtank_drain	stmt	-	x:Number,y:Number,z:Number,amount:Number,direction:Direction/Null			energyandfluid
+block_fluidtank_fill	stmt	-	x:Number,y:Number,z:Number,amount:Number,direction:Direction/Null		fluid	energyandfluid
+block_fluidtank_get	value	Number	x:Number,y:Number,z:Number,tank:Number,direction:Direction/Null			energyandfluid
+block_fluidtank_get_max	value	Number	x:Number,y:Number,z:Number,tank:Number,direction:Direction/Null			energyandfluid
+block_fluidtank_tanks	value	Number	x:Number,y:Number,z:Number,direction:Direction/Null			energyandfluid
+block_inv_can_insert	value	Boolean	x:Number,y:Number,z:Number,amount:Number,slotid:Number,item:MCItem			blockdata
+block_inv_clear_slot	stmt	-	x:Number,y:Number,z:Number,slotid:Number			blockactions
+block_inv_damage_item	stmt	-	x:Number,y:Number,z:Number,amount:Number,slotid:Number			blockactions
+block_inv_extract_items	stmt	-	x:Number,y:Number,z:Number,amount:Number,slotid:Number			blockactions
+block_inv_extract_items_get_result	value	MCItem	x:Number,y:Number,z:Number,amount:Number,slotid:Number		simulated	blockdata
+block_inv_get_amount_inslot	value	Number	x:Number,y:Number,z:Number,slotid:Number			blockdata
+block_inv_get_item_inslot	value	MCItem	x:Number,y:Number,z:Number,slotid:Number			blockdata
+block_inv_get_slot_count	value	Number	x:Number,y:Number,z:Number			blockdata
+block_inv_get_slot_stack_limit	value	Number	x:Number,y:Number,z:Number,slotid:Number			blockdata
+block_inv_insert_items	stmt	-	x:Number,y:Number,z:Number,amount:Number,slotid:Number,item:MCItem			blockactions
+block_inv_insert_items_get_result	value	Number	x:Number,y:Number,z:Number,amount:Number,slotid:Number,item:MCItem		simulated	blockdata
+block_inv_remove_items	stmt	-	x:Number,y:Number,z:Number,amount:Number,slotid:Number			blockactions
+block_inv_set_items	stmt	-	x:Number,y:Number,z:Number,amount:Number,slotid:Number,item:MCItem			blockactions
+block_is_fertilizable	value	Boolean	block:MCItemBlock			blockdata
+block_is_fluid	value	Boolean	block:MCItemBlock			blockdata
+block_is_fluid_source	value	Boolean	block:MCItemBlock			blockdata
+block_is_tagged_in	value	Boolean	a:MCItemBlock,b:String			blockdata
+block_is_valid_position	value	Boolean	block:MCItemBlock,x:Number,y:Number,z:Number			blockdata
+block_is_waterloggable	value	Boolean	block:MCItemBlock			blockdata
+block_nbt_itemstack_get	value	MCItem	x:Number,y:Number,z:Number,tagName:String			blockdata
+block_nbt_itemstack_set	stmt	-	x:Number,y:Number,z:Number,tagName:String,tagValue:MCItem			blockactions
+block_nbt_logic_get	value	Boolean	x:Number,y:Number,z:Number,tagName:String			blockdata
+block_nbt_logic_set	stmt	-	x:Number,y:Number,z:Number,tagName:String,tagValue:Boolean			blockactions
+block_nbt_num_get	value	Number	x:Number,y:Number,z:Number,tagName:String			blockdata
+block_nbt_num_set	stmt	-	x:Number,y:Number,z:Number,tagName:String,tagValue:Number			blockactions
+block_nbt_text_get	value	String	x:Number,y:Number,z:Number,tagName:String			blockdata
+block_nbt_text_set	stmt	-	x:Number,y:Number,z:Number,tagName:String,tagValue:String			blockactions
+block_notify	stmt	-	x:Number,y:Number,z:Number			blockactions
+block_play_break_effect	stmt	-	block:MCItemBlock,x:Number,y:Number,z:Number			blockactions
+block_random_from_tag	value	MCItemBlock	tag:String			blockdata
+block_registry_name	value	String	block:MCItemBlock			blockdata
+block_remove	stmt	-	x:Number,y:Number,z:Number			blockactions
+block_remove_drop	stmt	-	x:Number,y:Number,z:Number,x2:Number,y2:Number,z2:Number			blockactions
+block_remove_with_particles	stmt	-	x:Number,y:Number,z:Number			blockactions
+block_replace	stmt	-	block:MCItemBlock,x:Number,y:Number,z:Number		state,nbt	blockactions
+block_schedule_tick	stmt	-	x:Number,y:Number,z:Number,ticks:Number			blockactions
+block_set_boolean_property	stmt	-	property:String,x:Number,y:Number,z:Number,value:Boolean			blockactions
+block_set_direction	stmt	-	x:Number,y:Number,z:Number,direction:Direction			blockactions
+block_set_enum_property	stmt	-	property:String,x:Number,y:Number,z:Number,value:String			blockactions
+block_set_integer_property	stmt	-	property:String,x:Number,y:Number,z:Number,value:Number			blockactions
+block_simulate_right_click	stmt	-	x:Number,y:Number,z:Number,entity:Entity			blockactions
+blockat_enchant_power_bonus	value	Number	x:Number,y:Number,z:Number			blockdata
+blockat_hardness	value	Number	x:Number,y:Number,z:Number			blockdata
+blockat_is_side_solid	value	Boolean	direction:Direction,x:Number,y:Number,z:Number			blockdata
+blockat_is_solid	value	Boolean	x:Number,y:Number,z:Number			blockdata
+blockat_lightlevel	value	Number	x:Number,y:Number,z:Number			blockdata
+blockat_opacity	value	Number	x:Number,y:Number,z:Number			blockdata
+blockitem_to_mcitem	value	MCItem	source:MCItemBlock			itemdata
+blockstate_from_deps	value	MCItemBlock				mcelements
+blockstate_get_boolean_property	value	Boolean	property:String,block:MCItemBlock			blockdata
+blockstate_get_direction	value	Direction	block:MCItemBlock			blockdata
+blockstate_get_enum_property	value	String	property:String,block:MCItemBlock			blockdata
+blockstate_get_integer_property	value	Number	property:String,block:MCItemBlock			blockdata
+blockstate_with_boolean_property	value	MCItemBlock	block:MCItemBlock,property:String,value:Boolean			blockdata
+blockstate_with_direction	value	MCItemBlock	block:MCItemBlock,value:Direction			blockdata
+blockstate_with_enum_property	value	MCItemBlock	block:MCItemBlock,property:String,value:String			blockdata
+blockstate_with_integer_property	value	MCItemBlock	block:MCItemBlock,property:String,value:Number			blockdata
+compare_blockstates	value	Boolean	a:MCItemBlock,b:MCItemBlock			logicoperations
+compare_dimensionids	value	Boolean	a:DimensionType,b:DimensionType			logicoperations
+compare_directions	value	Boolean	a:Direction,b:Direction			logicoperations
+compare_entities	value	Boolean	a:Entity,b:Entity			logicoperations
+compare_mcblocks	value	Boolean	a:MCItemBlock,b:MCItemBlock			logicoperations
+compare_mcitems	value	Boolean	a:MCItem,b:MCItem			logicoperations
+compare_mcitems_oredictionary	value	Boolean	a:MCItem,b:String			itemdata
+console_log	stmt	-	message:String		message_type	text
+copy_mcitem	value	MCItem	source:MCItem			itemdata
+damagesource_from_type	value	DamageSource			damagetype	damagesources
+damagesource_from_type_cause	value	DamageSource	cause:Entity		damagetype	damagesources
+damagesource_from_type_cause_directcause	value	DamageSource	cause:Entity,directcause:Entity		damagetype	damagesources
+damagesource_get_direct_entity	value	Entity	damagesource:DamageSource			damagesources
+damagesource_get_entity	value	Entity	damagesource:DamageSource			damagesources
+damagesource_get_exhaustion	value	Number	damagesource:DamageSource			damagesources
+damagesource_is_cause_creative	value	Boolean	damagesource:DamageSource			damagesources
+damagesource_is_indirect	value	Boolean	damagesource:DamageSource			damagesources
+damagesource_is_tagged_in	value	Boolean	damagesource:DamageSource,tag:String			damagesources
+damagesource_isequalto	value	Boolean	damagesource:DamageSource		damagetype	logicoperations
+damagesource_scales_with_difficulty	value	Boolean	damagesource:DamageSource			damagesources
+deal_damage	stmt	-	amount:Number,entity:Entity,damagesource:DamageSource			entitymanagement
+direction_compare_axes	value	Boolean	a:Direction,b:Direction			directionactions
+direction_foreach	stmt	-	_placeholder:Direction	foreach		directionactions
+direction_foreach_horizontal	stmt	-	_placeholder:Direction	foreach		directionactions
+direction_iterator	value	Direction				mcelements
+direction_offset_x	value	Number	direction:Direction			directionactions
+direction_offset_y	value	Number	direction:Direction			directionactions
+direction_offset_z	value	Number	direction:Direction			directionactions
+direction_opposite	value	Direction	direction:Direction			directionactions
+direction_random	value	Direction				directionactions
+direction_rotated_clockwise	value	Direction	direction:Direction			directionactions
+direction_rotated_counterclockwise	value	Direction	direction:Direction			directionactions
+empty_itemstack	value	MCItem				mcelements
+entity_add_achievement	stmt	-	entity:Entity		achievement	playermanagement
+entity_add_exhaustion	stmt	-	entity:Entity,amount:Number			playermanagement
+entity_add_item	stmt	-	item:MCItem,amount:Number,entity:Entity			playermanagement
+entity_add_modifier	stmt	-	value:Number,entity:Entity		name,attribute,operation,permanent	entitymanagement
+entity_add_potion	stmt	-	level:Number,duration:Number,entity:Entity		potion	entitymanagement
+entity_add_potion_advanced	stmt	-	level:Number,duration:Number,ambient:Boolean,particles:Boolean,entity:Entity		potion	entitymanagement
+entity_add_recipe	stmt	-	entity:Entity,recipe:String			playermanagement
+entity_add_xp	stmt	-	xpamount:Number,entity:Entity			playermanagement
+entity_add_xp_level	stmt	-	xpamount:Number,entity:Entity			playermanagement
+entity_allow_building	stmt	-	condition:Boolean,entity:Entity			playermanagement
+entity_allow_flying	stmt	-	condition:Boolean,entity:Entity			playermanagement
+entity_armor_value	value	Number	entity:Entity			entitydata
+entity_canusecommand	value	Boolean	permissionlevel:Number,entity:Entity			playerdata
+entity_check_creature_type	value	Boolean	entity:Entity		type	entitydata
+entity_check_main_hand	value	Boolean	entity:Entity		hand	entitydata
+entity_checkgamemode	value	Boolean	entity:Entity		gamemode	playerdata
+entity_clear_inventory	stmt	-	entity:Entity			playermanagement
+entity_clearpotions	stmt	-	entity:Entity			entitymanagement
+entity_close_gui	stmt	-	entity:Entity			playermanagement
+entity_create	value	Entity			entity	advanced
+entity_data_integer_get	value	Number	entity:Entity		customEntity	entitydata
+entity_data_integer_set	stmt	-	entity:Entity,value:Number		customEntity	entitymanagement
+entity_data_logic_get	value	Boolean	entity:Entity		customEntity	entitydata
+entity_data_logic_set	stmt	-	entity:Entity,value:Boolean		customEntity	entitymanagement
+entity_data_string_get	value	String	entity:Entity		customEntity	entitydata
+entity_data_string_set	stmt	-	entity:Entity,value:String		customEntity	entitymanagement
+entity_despawn	stmt	-	entity:Entity			entitymanagement
+entity_dimension_id	value	DimensionType	entity:Entity			entitydata
+entity_direction	value	Number	entity:Entity			entitydata
+entity_direction_value	value	Direction	entity:Entity			entitydata
+entity_disable_damage	stmt	-	condition:Boolean,entity:Entity			playermanagement
+entity_execute_command	stmt	-	command:String,entity:Entity			entitymanagement
+entity_execute_command_result	value	String	command:String,entity:Entity			entitydata
+entity_extinguish	stmt	-	entity:Entity			entitymanagement
+entity_eyepos	value	Vector	entity:Entity			entitydata
+entity_foodlevel	value	Number	entity:Entity			playerdata
+entity_get_absorption	value	Number	entity:Entity			playerdata
+entity_get_armor_slot_item	value	MCItem	slotid:Number,entity:Entity			entitydata
+entity_get_attribute_base_value	value	Number	entity:Entity		attribute	entitydata
+entity_get_attribute_value	value	Number	entity:Entity		attribute	entitydata
+entity_get_controlling_passenger	value	Entity	entity:Entity			entitydata
+entity_get_fall	value	Number	entity:Entity			entitydata
+entity_get_fire_ticks	value	Number	entity:Entity			entitydata
+entity_get_first_passenger	value	Entity	entity:Entity			entitydata
+entity_get_fly_speed	value	Number	entity:Entity			playerdata
+entity_get_from_uuid	value	Entity	uuid:String			worlddata
+entity_get_id	value	Number	entity:Entity			entitydata
+entity_get_oxygen	value	Number	entity:Entity			entitydata
+entity_get_percent_frozen	value	Number	entity:Entity			entitydata
+entity_get_root_vehicle	value	Entity	entity:Entity			entitydata
+entity_get_saturation	value	Number	entity:Entity			playerdata
+entity_get_scoreboard_score	value	Number	score:String,entity:Entity			scoreboard
+entity_get_shootpower	value	Number	projectile_entity:Entity			entitydata
+entity_get_slot	value	MCItem	slotid:Number,entity:Entity			entitydata
+entity_get_spawn_x	value	Number	entity:Entity			playerdata
+entity_get_spawn_y	value	Number	entity:Entity			playerdata
+entity_get_spawn_z	value	Number	entity:Entity			playerdata
+entity_get_stepheight	value	Number	entity:Entity			entitydata
+entity_get_tickcount	value	Number	entity:Entity			entitydata
+entity_get_ticks_frozen	value	Number	entity:Entity			entitydata
+entity_get_use_item	value	MCItem	entity:Entity			entitydata
+entity_get_use_item_ticks	value	Number	entity:Entity			entitydata
+entity_get_uuid	value	String	entity:Entity			entitydata
+entity_get_walk_speed	value	Number	entity:Entity			playerdata
+entity_getowner	value	Entity	entity:Entity			entitydata
+entity_getridingentity	value	Entity	entity:Entity			entitydata
+entity_gettargetentity	value	Entity	entity:Entity			entitydata
+entity_has_achievement	value	Boolean	entity:Entity		achievement	playerdata
+entity_has_attribute	value	Boolean	entity:Entity		attribute	entitydata
+entity_has_item_inventory	value	Boolean	item:MCItem,entity:Entity			playerdata
+entity_has_modifier	value	Boolean	entity:Entity		attribute,name	entitydata
+entity_has_nogravity	value	Boolean	entity:Entity			entitydata
+entity_has_recipe	value	Boolean	entity:Entity,recipe:String			playerdata
+entity_has_screen_open	value	Boolean	entity:Entity		guiname	playerdata
+entity_haspotioneffect	value	Boolean	entity:Entity		potion	entitydata
+entity_health	value	Number	entity:Entity			entitydata
+entity_health_max	value	Number	entity:Entity			entitydata
+entity_inventory_foreach	stmt	-	entity:Entity,_placeholder:MCItem	foreach		entitymanagement
+entity_is_attack_swinging	value	Boolean	entity:Entity			entitydata
+entity_is_attackable	value	Boolean	entity:Entity			entitydata
+entity_is_elytra_flying	value	Boolean	entity:Entity			entitydata
+entity_is_glowing	value	Boolean	entity:Entity			entitydata
+entity_is_swimming	value	Boolean	entity:Entity			entitydata
+entity_is_tagged_in	value	Boolean	entity:Entity,tag:String			entitydata
+entity_is_underwater	value	Boolean	entity:Entity			entitydata
+entity_isaggressive	value	Boolean	entity:Entity			entitydata
+entity_isalive	value	Boolean	entity:Entity			entitydata
+entity_isbeingridden	value	Boolean	entity:Entity			entitydata
+entity_isblocking	value	Boolean	entity:Entity			entitydata
+entity_isburning	value	Boolean	entity:Entity			entitydata
+entity_ischild	value	Boolean	entity:Entity			entitydata
+entity_iscreative	value	Boolean	entity:Entity			playerdata
+entity_isimmunetoexplosions	value	Boolean	entity:Entity			entitydata
+entity_isimmunetofire	value	Boolean	entity:Entity			entitydata
+entity_isinlava	value	Boolean	entity:Entity			entitydata
+entity_isinvisible	value	Boolean	entity:Entity			entitydata
+entity_isinvulnerable	value	Boolean	entity:Entity			entitydata
+entity_isinwall	value	Boolean	entity:Entity			entitydata
+entity_isinwater	value	Boolean	entity:Entity			entitydata
+entity_isinwater_orbubblecolumn	value	Boolean	entity:Entity			entitydata
+entity_isinwaterrain_orbubblecolumn	value	Boolean	entity:Entity			entitydata
+entity_isleashed	value	Boolean	entity:Entity			entitydata
+entity_isnonboss	value	Boolean	entity:Entity			entitydata
+entity_isonground	value	Boolean	entity:Entity			entitydata
+entity_isriding	value	Boolean	entity:Entity			entitydata
+entity_issleeping	value	Boolean	entity:Entity			entitydata
+entity_issneaking	value	Boolean	entity:Entity			entitydata
+entity_issprinting	value	Boolean	entity:Entity			entitydata
+entity_istamed	value	Boolean	entity:Entity			entitydata
+entity_istamed_by	value	Boolean	entity:Entity,tamedBy:Entity			entitydata
+entity_iteminhand	value	MCItem	entity:Entity			entitydata
+entity_iteminoffhand	value	MCItem	entity:Entity			entitydata
+entity_look_angle	value	Vector	entity:Entity			entitydata
+entity_look_angle_x	value	Number	entity:Entity			entitydata
+entity_look_angle_y	value	Number	entity:Entity			entitydata
+entity_look_angle_z	value	Number	entity:Entity			entitydata
+entity_look_face	value	Direction	maxdistance:Number,entity:Entity		fluid_mode,block_mode	entitydata
+entity_looking_at_block	value	Boolean	maxdistance:Number,entity:Entity		fluid_mode,block_mode	entitydata
+entity_lookpos	value	Vector	maxdistance:Number,entity:Entity		fluid_mode,block_mode	entitydata
+entity_lookpos_x	value	Number	maxdistance:Number,entity:Entity		fluid_mode,block_mode	entitydata
+entity_lookpos_y	value	Number	maxdistance:Number,entity:Entity		fluid_mode,block_mode	entitydata
+entity_lookpos_z	value	Number	maxdistance:Number,entity:Entity		fluid_mode,block_mode	entitydata
+entity_loot_table_foreach	stmt	-	location:String,entity:Entity,_placeholder:MCItem	foreach		entitymanagement
+entity_makeride	stmt	-	sourceentity:Entity,entity:Entity			entitymanagement
+entity_makestopriding	stmt	-	entity:Entity			entitymanagement
+entity_maketamed	stmt	-	entity:Entity,sourceentity:Entity			entitymanagement
+entity_name	value	String	entity:Entity			entitydata
+entity_nbt_itemstack_get	value	MCItem	tagName:String,entity:Entity			entitydata
+entity_nbt_itemstack_set	stmt	-	tagName:String,tagValue:MCItem,entity:Entity			entitymanagement
+entity_nbt_logic_get	value	Boolean	tagName:String,entity:Entity			entitydata
+entity_nbt_logic_set	stmt	-	tagName:String,tagValue:Boolean,entity:Entity			entitymanagement
+entity_nbt_num_get	value	Number	tagName:String,entity:Entity			entitydata
+entity_nbt_num_set	stmt	-	tagName:String,tagValue:Number,entity:Entity			entitymanagement
+entity_nbt_text_get	value	String	tagName:String,entity:Entity			entitydata
+entity_nbt_text_set	stmt	-	tagName:String,tagValue:String,entity:Entity			entitymanagement
+entity_open_gui	stmt	-	x:Number,y:Number,z:Number,entity:Entity		guiname	playermanagement
+entity_override_fall	stmt	-	height:Number,entity:Entity			entitymanagement
+entity_passengers_direct_foreach	stmt	-	entity:Entity,_placeholder:Entity	foreach		entitymanagement
+entity_passengers_indirect_foreach	stmt	-	entity:Entity,_placeholder:Entity	foreach		entitymanagement
+entity_pathfind_to	stmt	-	entity:Entity,x:Number,y:Number,z:Number,speed:Number			entitymanagement
+entity_pitch	value	Number	entity:Entity			entitydata
+entity_pos	value	Vector	entity:Entity			entitydata
+entity_pos_x	value	Number	entity:Entity			entitydata
+entity_pos_y	value	Number	entity:Entity			entitydata
+entity_pos_z	value	Number	entity:Entity			entitydata
+entity_potioneffectlevel	value	Number	entity:Entity		potion	entitydata
+entity_potioneffectremaining	value	Number	entity:Entity		potion	entitydata
+entity_push	stmt	-	entity:Entity,x:Number,y:Number,z:Number			entitymanagement
+entity_registry_name	value	String	entity:Entity			entitydata
+entity_remove_achievement	stmt	-	entity:Entity		achievement	playermanagement
+entity_remove_item	stmt	-	item:MCItem,amount:Number,entity:Entity			playermanagement
+entity_remove_modifier	stmt	-	entity:Entity		name,attribute	entitymanagement
+entity_remove_recipe	stmt	-	entity:Entity,recipe:String			playermanagement
+entity_remove_specific_potion_effect	stmt	-	entity:Entity		potion	entitymanagement
+entity_remove_xp	stmt	-	amount:Number,entity:Entity			playermanagement
+entity_remove_xp_level	stmt	-	xpamount:Number,entity:Entity			playermanagement
+entity_rotate_to_face	stmt	-	x:Number,y:Number,z:Number,entity:Entity			entitymanagement
+entity_run_function	stmt	-	function:String,entity:Entity			entitymanagement
+entity_send_chat	stmt	-	text:String,actbar:Boolean,entity:Entity			playermanagement
+entity_set_armor_slot_item	stmt	-	slotid:Number,item:MCItem,entity:Entity			entitymanagement
+entity_set_attribute_base_value	stmt	-	entity:Entity,value:Number		attribute	entitymanagement
+entity_set_display_name	stmt	-	displayname:String,entity:Entity			entitymanagement
+entity_set_fire	stmt	-	seconds:Number,entity:Entity			entitymanagement
+entity_set_flying	stmt	-	condition:Boolean,entity:Entity			playermanagement
+entity_set_foodlevel	stmt	-	foodlevel:Number,entity:Entity			playermanagement
+entity_set_gamemode	stmt	-	entity:Entity		gamemode	playermanagement
+entity_set_health	stmt	-	health:Number,entity:Entity			entitymanagement
+entity_set_invisible	stmt	-	entity:Entity,boolean:Boolean			entitymanagement
+entity_set_mainhand_item	stmt	-	item:MCItem,amount:Number,entity:Entity			entitymanagement
+entity_set_movement	stmt	-	vx:Number,vy:Number,vz:Number,entity:Entity			entitymanagement
+entity_set_nogravity	stmt	-	entity:Entity,gravityValue:Boolean			entitymanagement
+entity_set_offhand_item	stmt	-	item:MCItem,amount:Number,entity:Entity			entitymanagement
+entity_set_oxygen	stmt	-	entity:Entity,air:Number			entitymanagement
+entity_set_rotation	stmt	-	yaw:Number,pitch:Number,entity:Entity			entitymanagement
+entity_set_saturation	stmt	-	entity:Entity,amount:Number			playermanagement
+entity_set_scoreboard_score	stmt	-	score:String,value:Number,entity:Entity			scoreboard
+entity_set_slot	stmt	-	slotid:Number,entity:Entity,slotitem:MCItem,amount:Number			entitymanagement
+entity_set_sneaking	stmt	-	entity:Entity,boolean:Boolean			entitymanagement
+entity_set_spawn	stmt	-	x:Number,y:Number,z:Number,entity:Entity			playermanagement
+entity_set_sprinting	stmt	-	entity:Entity,boolean:Boolean			entitymanagement
+entity_set_stepheight	stmt	-	entity:Entity,stepHeight:Number			entitymanagement
+entity_set_target	stmt	-	entity:Entity,sourceentity:Entity			entitymanagement
+entity_set_ticks_frozen	stmt	-	entity:Entity,ticksfrozen:Number			entitymanagement
+entity_setinweb	stmt	-	entity:Entity			entitymanagement
+entity_size_height	value	Number	entity:Entity			entitydata
+entity_size_width	value	Number	entity:Entity			entitydata
+entity_stop_navigation	stmt	-	entity:Entity			entitymanagement
+entity_submerged_height	value	Number	entity:Entity			entitydata
+entity_swing_mainhand	stmt	-	entity:Entity			entitymanagement
+entity_swing_offhand	stmt	-	entity:Entity			entitymanagement
+entity_switch_dimension	stmt	-	entity:Entity		dimension	playermanagement
+entity_vel	value	Vector	entity:Entity			entitydata
+entity_vel_x	value	Number	entity:Entity			entitydata
+entity_vel_y	value	Number	entity:Entity			entitydata
+entity_vel_z	value	Number	entity:Entity			entitydata
+entity_xp_until_next_level	value	Number	entity:Entity			playerdata
+entity_xplevel	value	Number	entity:Entity			playerdata
+execute_command	stmt	-	command:String,x:Number,y:Number,z:Number			worldmanagement
+execute_command_result	value	String	command:String,x:Number,y:Number,z:Number			worlddata
+explode	stmt	-	power:Number,x:Number,y:Number,z:Number		mode	worldmanagement
+get_command_parameter_blockpos_x	value	Number			param	commands
+get_command_parameter_blockpos_y	value	Number			param	commands
+get_command_parameter_blockpos_z	value	Number			param	commands
+get_command_parameter_blockstate	value	MCItemBlock			param	commands
+get_command_parameter_entities_foreach	stmt	-	_placeholder:Entity	foreach	param	commands
+get_command_parameter_entity	value	Entity			param	commands
+get_command_parameter_itemstack	value	MCItem			param	commands
+get_command_parameter_logic	value	Boolean			param	commands
+get_command_parameter_message	value	String			param	commands
+get_command_parameter_number	value	Number			param	commands
+get_command_parameter_resource_location	value	String			param	commands
+get_command_parameter_string	value	String			param	commands
+get_command_parameters	value	String			paramid	commands
+get_dimensionid	value	DimensionType			dimension	mcelements
+get_entity_from_id	value	Entity	id:Number			worlddata
+get_localized_text	value	String	key:String			text
+gui_clear_slot	stmt	-	slotid:Number,entity:Entity			guimanagement
+gui_damage_item	stmt	-	amount:Number,slotid:Number,entity:Entity			guimanagement
+gui_get_amount_inslot	value	Number	slotid:Number,entity:Entity			guimanagement
+gui_get_item_inslot	value	MCItem	slotid:Number,entity:Entity			guimanagement
+gui_get_text_textfield	value	String	entity:Entity		textfield	guimanagement
+gui_get_value_checkbox	value	Boolean	entity:Entity		checkbox	guimanagement
+gui_get_value_slider	value	Number	entity:Entity		slider	guimanagement
+gui_remove_items	stmt	-	amount:Number,slotid:Number,entity:Entity			guimanagement
+gui_set_checkbox	stmt	-	entity:Entity,value:Boolean		checkbox	guimanagement
+gui_set_items	stmt	-	amount:Number,slotid:Number,item:MCItem,entity:Entity			guimanagement
+gui_set_text_textfield	stmt	-	entity:Entity,text:String		textfield	guimanagement
+gui_set_value_slider	stmt	-	entity:Entity,value:Number		slider	guimanagement
+is_mod_loaded	value	Boolean	modid:String			advanced
+item_add_enhancement	stmt	-	level:Number,item:MCItem		enhancement	itemmanagement
+item_bucket_to_fluid	value	MCItemBlock	source:MCItem			blockdata
+item_can_harvest	value	Boolean	item:MCItem,block:MCItemBlock			itemdata
+item_can_smelt	value	Boolean	item:MCItem			itemdata
+item_check_rarity	value	Boolean	item:MCItem		rarity	itemdata
+item_cooldown_for	stmt	-	ticks:Number,entity:Entity,item:MCItem			itemmanagement
+item_damage	stmt	-	amount:Number,item:MCItem			itemmanagement
+item_enchanted_with_xp	value	MCItem	item:MCItem,levels:Number,treasure:Boolean			itemdata
+item_fuel_power	value	Number	item:MCItem			itemdata
+item_get_cooldown	value	Number	entity:Entity,item:MCItem			itemdata
+item_get_damage	value	Number	item:MCItem			itemdata
+item_get_enhancement	value	Number	item:MCItem		enhancement	itemdata
+item_get_food_value	value	Number	item:MCItem			itemdata
+item_get_max_damage	value	Number	item:MCItem			itemdata
+item_get_potion	value	MCItem			type,potion	itemdata
+item_get_saturation_value	value	Number	item:MCItem			itemdata
+item_is_cooldown	value	Boolean	entity:Entity,item:MCItem			itemdata
+item_is_enchantable	value	Boolean	item:MCItem			itemdata
+item_is_enchanted	value	Boolean	item:MCItem			itemdata
+item_is_food	value	Boolean	item:MCItem			itemdata
+item_istype	value	Boolean	item:MCItem		item_type	itemdata
+item_name	value	String	item:MCItem			itemdata
+item_nbt_copy	stmt	-	a:MCItem,b:MCItem		ignoredefaults	itemmanagement
+item_nbt_itemstack_get	value	MCItem	tagName:String,item:MCItem			itemdata
+item_nbt_itemstack_set	stmt	-	tagName:String,tagValue:MCItem,item:MCItem			itemmanagement
+item_nbt_logic_get	value	Boolean	tagName:String,item:MCItem			itemdata
+item_nbt_logic_set	stmt	-	tagName:String,tagValue:Boolean,item:MCItem			itemmanagement
+item_nbt_num_get	value	Number	tagName:String,item:MCItem			itemdata
+item_nbt_num_set	stmt	-	tagName:String,tagValue:Number,item:MCItem			itemmanagement
+item_nbt_text_get	value	String	tagName:String,item:MCItem			itemdata
+item_nbt_text_set	stmt	-	tagName:String,tagValue:String,item:MCItem			itemmanagement
+item_random_from_tag	value	MCItem	tag:String			itemdata
+item_registry_name	value	String	item:MCItem			itemdata
+item_set_damage	stmt	-	amount:Number,item:MCItem			itemmanagement
+item_set_display_name	stmt	-	displayname:String,item:MCItem			itemmanagement
+item_show_totemlike_animation	stmt	-	item:MCItem			itemmanagement
+item_smelting_result	value	MCItem	item:MCItem			itemdata
+itementity_to_mcitem	value	MCItem	source:Entity			entitydata
+itemhandler_get_slot	value	MCItem	slotid:Number,item:MCItem			itemdata
+itemhandler_set_slot	stmt	-	slotid:Number,item:MCItem,slotitem:MCItem,amount:Number			itemmanagement
+itemstack_get_count	value	Number	item:MCItem			itemdata
+itemstack_get_max_stack_size	value	Number	item:MCItem			itemdata
+itemstack_grow	stmt	-	amount:Number,item:MCItem			itemmanagement
+itemstack_has_enchantment	value	Boolean	item:MCItem		enhancement	itemdata
+itemstack_is_damageable	value	Boolean	item:MCItem			itemdata
+itemstack_is_damaged	value	Boolean	item:MCItem			itemdata
+itemstack_is_stackable	value	Boolean	item:MCItem			itemdata
+itemstack_iterator	value	MCItem				mcelements
+itemstack_remove_specific_enchantment	stmt	-	item:MCItem		enhancement	itemmanagement
+itemstack_set_count	stmt	-	amount:Number,item:MCItem			itemmanagement
+itemstack_shrink	stmt	-	amount:Number,item:MCItem			itemmanagement
+itemstack_to_mcitem	value	MCItem				mcelements
+logic_entity_compare	value	Boolean	compareTo:Entity		entity	logicoperations
+logic_vector_compare	value	Boolean	vector1:Vector,vector2:Vector			logicoperations
+loot_table_foreach	stmt	-	location:String,_placeholder:MCItem	foreach		itemmanagement
+math_clamp	value	Number	value:Number,min:Number,max:Number			math
+math_lerp	value	Number	t:Number,a:Number,b:Number			math
+math_random_int_between	value	Number	min:Number,max:Number			math
+math_random_number_between	value	Number	min:Number,max:Number			math
+mcitem_to_block	value	MCItemBlock	source:MCItem			blockdata
+move_entity	stmt	-	x:Number,y:Number,z:Number,entity:Entity			entitymanagement
+place_schematic	stmt	-	x:Number,y:Number,z:Number		rotation,mirror,schematic	worldmanagement
+play_sound	stmt	-	x:Number,y:Number,z:Number,level:Number,pitch:Number		sound,soundcategory	worldmanagement
+projectile_shoot_from_entity	stmt	-	projectile:ProjectileEntity,entity:Entity,speed:Number,inaccuracy:Number			projectilemanagement
+projectile_shoot_from_pos	stmt	-	projectile:ProjectileEntity,x:Number,y:Number,z:Number,dx:Number,dy:Number,dz:Number,speed:Number,inaccuracy:Number			projectilemanagement
+projectiles_arrow	value	ProjectileEntity	damage:Number,knockback:Number,piercing:Number,shooter:Entity		projectile,fire,particles,pickup	projectilemanagement
+projectiles_fireball	value	ProjectileEntity	ax:Number,ay:Number,az:Number,shooter:Entity		projectile	projectilemanagement
+projectiles_potion	value	ProjectileEntity	ax:Number,ay:Number,az:Number,shooter:Entity		potionType,potion	projectilemanagement
+projectiles_throwable	value	ProjectileEntity	shooter:Entity		projectile	projectilemanagement
+provided_dimensionid	value	DimensionType				mcelements
+registryname_to_mcitem	value	MCItem	registryname:String			itemdata
+registryname_to_mcitemblock	value	MCItemBlock	registryname:String			blockdata
+run_function	stmt	-	function:String,x:Number,y:Number,z:Number			worldmanagement
+set_global_spawn	stmt	-	x:Number,y:Number,z:Number			worldmanagement
+set_time	stmt	-	time:Number			worldmanagement
+spawn_entity	stmt	-	x:Number,y:Number,z:Number		entity	worldmanagement
+spawn_entity_get	value	Entity	x:Number,y:Number,z:Number		entity	worlddata
+spawn_entity_with_rotation	stmt	-	x:Number,y:Number,z:Number,yaw:Number,pitch:Number		entity	worldmanagement
+spawn_entity_with_rotation_velocity	stmt	-	x:Number,y:Number,z:Number,yaw:Number,pitch:Number,vx:Number,vy:Number,vz:Number		entity	worldmanagement
+spawn_gem	stmt	-	block:MCItem,x:Number,y:Number,z:Number,pickUpDelay:Number		despawn	worldmanagement
+spawn_particle	stmt	-	x:Number,y:Number,z:Number,xs:Number,ys:Number,zs:Number		particle	worldmanagement
+spawn_particle_multi	stmt	-	x:Number,y:Number,z:Number,dx:Number,dy:Number,dz:Number,speed:Number,count:Number		particle	worldmanagement
+spawn_xporb	stmt	-	xpamount:Number,x:Number,y:Number,z:Number			worldmanagement
+strike_lightning	stmt	-	x:Number,y:Number,z:Number		effectOnly	worldmanagement
+team_add_entity	stmt	-	name:String,entity:Entity			scoreboard
+team_create_new	stmt	-	name:String			scoreboard
+team_delete	stmt	-	name:String			scoreboard
+team_get_entity_team	value	String	entity:Entity			scoreboard
+team_get_friendlyfire	value	Boolean	name:String			scoreboard
+team_is_deathmessage_visibility	value	Boolean	name:String		visibility	scoreboard
+team_is_nametag_visibility	value	Boolean	name:String		visibility	scoreboard
+team_remove_entity	stmt	-	name:String,entity:Entity			scoreboard
+team_set_deathmessage_visibility	stmt	-	name:String		visibility	scoreboard
+team_set_friendlyfire	stmt	-	name:String,condition:Boolean			scoreboard
+team_set_nametag_visibility	stmt	-	name:String		visibility	scoreboard
+vector_distance	value	Number	vector1:Vector,vector2:Vector			vector
+vector_dual_ops	value	Vector	vector1:Vector,vector2:Vector		vector_opcodes	vector
+vector_length	value	Number	vector:Vector			vector
+vector_new_vector	value	Vector	x:Number,y:Number,z:Number			vector
+vector_normalize	value	Vector	vector:Vector			vector
+vector_number_scale	value	Vector	vector:Vector,scaleValue:Number		vector_opcodes	vector
+vector_pos_x	value	Number	vector:Vector			vector
+vector_pos_y	value	Number	vector:Vector			vector
+vector_pos_z	value	Number	vector:Vector			vector
+wait	stmt	-	ticks:Number	do		logicloops
+world_data_biomeat	value	Boolean	x:Number,y:Number,z:Number		biome	worlddata
+world_data_biomeat_tag	value	Boolean	x:Number,y:Number,z:Number,tag:String			worlddata
+world_data_block_direction_at	value	Direction	x:Number,y:Number,z:Number			blockdata
+world_data_blockat	value	MCItemBlock	x:Number,y:Number,z:Number			blockdata
+world_data_canseesky	value	Boolean	x:Number,y:Number,z:Number			worlddata
+world_data_checkdifficulty	value	Boolean			difficulty	worlddata
+world_data_current_time	value	Number				worlddata
+world_data_dimensionid	value	DimensionType				worlddata
+world_data_fluidat	value	MCItemBlock	x:Number,y:Number,z:Number			blockdata
+world_data_get_indirect_power	value	Number	x:Number,y:Number,z:Number			worlddata
+world_data_get_redstone_power	value	Number	x:Number,y:Number,z:Number,direction:Direction			worlddata
+world_data_heightat	value	Number	x:Number,z:Number		heightType	worlddata
+world_data_is_block_powered	value	Boolean	x:Number,y:Number,z:Number			worlddata
+world_data_is_chunk_loaded	value	Boolean	x:Number,y:Number,z:Number			worlddata
+world_data_is_point_inside_block_collision_shape	value	Boolean	point:Vector			worlddata
+world_data_isair	value	Boolean	x:Number,y:Number,z:Number			worlddata
+world_data_isday	value	Boolean				worlddata
+world_data_israided	value	Boolean	x:Number,y:Number,z:Number			worlddata
+world_data_israining	value	Boolean				worlddata
+world_data_isremote	value	Boolean				worlddata
+world_data_isthundering	value	Boolean				worlddata
+world_data_isvillage	value	Boolean	x:Number,y:Number,z:Number			worlddata
+world_data_light_level	value	Number	x:Number,y:Number,z:Number			worlddata
+world_data_light_level_specific	value	Number	x:Number,y:Number,z:Number		layer	worlddata
+world_data_logic_getgamerule	value	Boolean			gamerulesboolean	worlddata
+world_data_logic_setgamerule	stmt	-	gameruleValue:Boolean		gamerulesboolean	worldmanagement
+world_data_moon_phase	value	Number				worlddata
+world_data_num_getgamerule	value	Number			gamerulesnumber	worlddata
+world_data_num_setgamerule	stmt	-	gameruleValue:Number		gamerulesnumber	worldmanagement
+world_data_number_players_server	value	Number				worlddata
+world_data_number_players_world	value	Number				worlddata
+world_data_spawn_x	value	Number				worlddata
+world_data_spawn_y	value	Number				worlddata
+world_data_spawn_z	value	Number				worlddata
+world_data_temperature	value	Number	x:Number,y:Number,z:Number			worlddata
+world_entity_corners_foreach	stmt	-	exclude:Entity,x1:Number,y1:Number,z1:Number,x2:Number,y2:Number,z2:Number,_placeholder:Entity	foreach		worldmanagement
+world_entity_inrange	value	Entity	x:Number,y:Number,z:Number,range:Number		entity	worlddata
+world_entity_inrange_exists	value	Boolean	x:Number,y:Number,z:Number,range:Number		entity	worlddata
+world_entity_inrange_foreach	stmt	-	x:Number,y:Number,z:Number,range:Number,_placeholder:Entity	foreach		worldmanagement
+world_entity_player_foreach	stmt	-	_placeholder:Entity	foreach		worldmanagement
+world_loot_table_foreach	stmt	-	location:String,x:Number,y:Number,z:Number,_placeholder:MCItem	foreach		worldmanagement
+world_make_portal	stmt	-	x:Number,y:Number,z:Number		dimension	worldmanagement
+world_place_feature	stmt	-	x:Number,y:Number,z:Number		feature	worldmanagement
+world_place_feature_with_result	value	Boolean	x:Number,y:Number,z:Number		feature	worldmanagement
+world_send_chat	stmt	-	text:String		color,bold,italic,underlined	worldmanagement
+world_set_downfall	stmt	-	condition:Boolean			worldmanagement
+world_spawn_falling_block	stmt	-	block:MCItemBlock,x:Number,y:Number,z:Number			worldmanagement
+world_switch_world	stmt	-		worldstatements	dimension	worldmanagement
+world_trigger_gameevent	stmt	-	x:Number,y:Number,z:Number,trigger:Entity		gameevent	worldmanagement
+world_use_bonemeal	stmt	-	x:Number,y:Number,z:Number			worldmanagement

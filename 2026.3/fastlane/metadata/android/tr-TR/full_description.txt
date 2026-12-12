@@ -1,0 +1,34 @@
+Mobile Creator, Android telefon ve tabletler için bağımsız olarak geliştirilen açık kaynaklı bir Minecraft mod stüdyosudur. Mod çalışma alanı oluşturun, elementlerini tasarlayın, kaynak kodu üretin ve mod JAR dosyasını doğrudan cihazınızda derleyin.
+
+<b>Android üzerinde mod geliştirme</b>
+Kotlin ve Jetpack Compose ile çok modüllü bir proje olarak geliştirilmiştir. Düzenleme, kod üretimi ve derleme adımları için bilgisayar gerekmez.
+
+<b>Workspace yönetimi</b>
+Çalışma alanlarını oluşturun, çoğaltın, yedekleyin, geri yükleyin, içe ve dışa aktarın. Proje dosyalarınız uygulamanın kendi depolama alanında kalır.
+
+<b>Element düzenleme</b>
+Eşya, yiyecek, alet, zırh, blok, canlı varlık, tarif, ganimet tablosu, büyü, iksir, yaratıcı sekme, tablo ve daha fazlası; ayrıca prosedür editörü ve ganimet tablosu editörü.
+
+<b>Generator sistemi</b>
+Kaynak kod, generator eklentilerinden (FreeMarker şablonları) üretilir. NeoForge 26.3 ve NeoForge 1.21.1 generatorları uygulamayla gelir; başka generator eklentileri içe aktarılabilir.
+
+<b>Java ve Gradle</b>
+Uygulama kendi Java çalışma zamanını ve Gradle dağıtımını yönetir. Bunlar kurulum sırasında indirilir (Java: Termux paket deposu, Gradle: services.gradle.org), SHA-256 ile doğrulanır ve kullanılmadan önce çalıştırılarak denenir.
+
+<b>Mod derleme</b>
+Kaynakları üretin, Gradle'ı çalıştırın ve hazır JAR dosyasını İndirilenler klasörüne veya seçtiğiniz klasöre aktarın. Derleme hataları anlaşılır şekilde açıklanır.
+
+<b>Texture düzenleme</b>
+Yakınlaştırma, ızgara, geri al/ileri al ve saydamlık destekli piksel editörü; texture kütüphanesi, 3B önizleme, canlı varlıklar için 3B boyama, renk değiştirme araçları ve zırh katmanı içe aktarma.
+
+<b>Plugin yönetimi</b>
+Generator eklentilerini ZIP olarak içe aktarın. Eklentiler yalnızca veri olarak okunur; masaüstü Java eklenti kodu asla çalıştırılmaz.
+
+<b>Açık kaynak</b>
+Kaynak kod Academic Free License 3.0, texture'lar MIT, uygulamayla gelen generator eklentileri GPL-3.0 lisansıyla yayımlanır.
+
+<b>Bilinen sınırlamalar</b>
+Masaüstü MCreator ile birebir aynı özelliklere sahip değildir. Gerçek mod derlemesi bol boş depolama, bellek ve ilk kurulum için çalışan internet bağlantısı gerektirir; düşük belleği olan cihazlarda derleme başarısız olabilir. Her element türü her generator için bulunmaz.
+
+<b>Bağımsız geliştirme bildirimi</b>
+Mobile Creator bağımsız olarak geliştirilmiş açık kaynaklı bir projedir. Pylo veya resmi MCreator projesi ile hiçbir bağlantısı yoktur. Minecraft, Mojang Studios'un ticari markasıdır.
